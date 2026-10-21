@@ -1,0 +1,16 @@
+{
+  "name": "agentcut-mcp",
+  "version": "1.0.0",
+  "description": "Read only MCP server for the AgentCut directory of AI agent tools and MCP servers for video editors",
+  "type": "module",
+  "main": "api/mcp.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["mcp", "model-context-protocol", "video-editing", "claude-code", "after-effects", "premiere-pro", "davinci-resolve"],
+  "homepage": "https://agentcut.dev",
+  "repository": { "type": "git", "url": "https://github.com/MIZZTIK/agentcut-mcp.git" },
+  "author": "Nick Mayer",
+  "license": "MIT",
+  "engines": { "node": ">=20" }
+}
