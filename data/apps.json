@@ -1,0 +1,101 @@
+[
+ {
+  "key": "after-effects",
+  "label": "After Effects",
+  "path": "/after-effects-mcp/",
+  "title": "After Effects MCP servers and AI agent tools",
+  "h1": "After Effects MCP servers",
+  "kw": "after effects mcp",
+  "intro": "These connectors let Claude, Codex, Cursor and other AI agents build and edit compositions, layers, keyframes and expressions in a running After Effects. Almost all of them work through an ExtendScript or CEP bridge, so the agent can run scripts inside your project. Work on a copy until you trust the tool"
+ },
+ {
+  "key": "premiere-pro",
+  "label": "Premiere Pro",
+  "path": "/premiere-pro-mcp/",
+  "title": "Premiere Pro MCP: connect Claude and AI agents to Premiere",
+  "h1": "Premiere Pro MCP and Claude integrations",
+  "kw": "premiere pro claude",
+  "intro": "Premiere connectors talk to the app through Adobe's CEP (ExtendScript) panels or the newer UXP plugin system. CEP bridges are more mature today. UXP ones usually need Adobe's free UXP Developer Tool open while you work"
+ },
+ {
+  "key": "davinci-resolve",
+  "label": "DaVinci Resolve",
+  "path": "/davinci-resolve-mcp/",
+  "title": "DaVinci Resolve AI agent and MCP servers (Free vs Studio)",
+  "h1": "DaVinci Resolve AI agents and MCP servers",
+  "kw": "davinci resolve ai agent",
+  "intro": "Resolve's external scripting API only works in Studio (paid). Free edition tools get around this with a small script running inside Resolve, but several projects report that Resolve 21.1 moved Python menu scripting to Studio, so check each tool's edition notes against your version"
+ },
+ {
+  "key": "capcut",
+  "label": "CapCut",
+  "path": "/capcut-mcp/",
+  "title": "CapCut MCP servers and AI editing tools",
+  "h1": "CapCut MCP servers",
+  "kw": "capcut mcp",
+  "intro": "CapCut has no official scripting API. These tools edit CapCut or Jianying draft files on disk (usually with CapCut closed), or go through the VectCutAPI backend. All are unofficial"
+ },
+ {
+  "key": "final-cut-pro",
+  "label": "Final Cut Pro",
+  "path": "/final-cut-pro-mcp/",
+  "title": "Final Cut Pro MCP servers (FCPXML and live control)",
+  "h1": "Final Cut Pro MCP servers",
+  "kw": "final cut pro mcp",
+  "intro": "Most Final Cut Pro connectors read and write FCPXML timelines that you import, and a few add live control on macOS. Beware of copycat repositories: we found several zero star repos reusing the same description as a popular FCPXML server"
+ },
+ {
+  "key": "ffmpeg",
+  "label": "FFmpeg",
+  "path": "/ffmpeg-mcp/",
+  "title": "FFmpeg MCP servers and agent video tools",
+  "h1": "FFmpeg MCP servers and video toolkits",
+  "kw": "ffmpeg mcp",
+  "intro": "FFmpeg based tools let an agent trim, caption, reframe and render files directly, with no editor app needed. Prefer tools with typed operations over ones that pass raw shell strings"
+ },
+ {
+  "key": "capcut-alternative",
+  "label": "Agent native editors",
+  "path": "/ai-video-editors/",
+  "title": "Open-source video editors AI agents can drive",
+  "h1": "Video editors built for AI agents",
+  "kw": "ai video editor mcp",
+  "intro": "New open source editors that expose their timeline to agents over MCP or an API, so you can watch Claude or Codex make edits you can still change by hand"
+ },
+ {
+  "key": "programmatic-video",
+  "label": "Programmatic video",
+  "path": "/programmatic-video/",
+  "title": "Programmatic video for AI agents: Remotion, HyperFrames",
+  "h1": "Programmatic video for agents",
+  "kw": "remotion claude code",
+  "intro": "Video made with code. The agent writes React or HTML compositions that render to MP4. Good for templates, data driven videos and motion graphics without an NLE"
+ },
+ {
+  "key": "n8n",
+  "label": "n8n workflows",
+  "path": "/n8n-video-workflows/",
+  "title": "n8n video editing workflows and templates",
+  "h1": "n8n video automation workflows",
+  "kw": "n8n video editing workflow",
+  "intro": "Importable n8n workflows that clip, caption, composite or render video automatically. Check each one's requirements: some only run on self hosted n8n because they need FFmpeg on the server"
+ },
+ {
+  "key": "blender",
+  "label": "Blender",
+  "path": "/blender-mcp/",
+  "title": "Blender MCP for motion designers",
+  "h1": "Blender MCP",
+  "kw": "blender mcp",
+  "intro": "Blender's AI connectors are the most mature of any creative app, useful for 3D motion work alongside After Effects or Resolve"
+ },
+ {
+  "key": "official-mcp",
+  "label": "Official MCP",
+  "path": "/official-mcp/",
+  "title": "Video tools with an official MCP server",
+  "h1": "Video tools with an official MCP server",
+  "kw": "video editing mcp server",
+  "intro": "Video apps like OpusClip, Descript and Riverside now run their own MCP servers. Connect one and Claude, Codex or Cursor can clip, caption, edit or render in that app for you"
+ }
+]

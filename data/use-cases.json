@@ -1,0 +1,328 @@
+{
+ "updated": "2026-10-17",
+ "cases": [
+  {
+   "id": "wildlion-resolve",
+   "tools": [
+    "davinci-resolve-mcp-server-samuelgursky"
+   ],
+   "problems": [
+    "batch-export",
+    "organize-media"
+   ],
+   "who": "Poul Waligora",
+   "role": "head of post production at ACN International, runs Wild Lion Media",
+   "source": "Wild Lion Media blog",
+   "kind": "blog",
+   "date": "2026-04-03",
+   "url": "https://wildlion.media/claude-davinci-resolve/",
+   "summary": "Built a Claude chat for Resolve using samuelgursky's Resolve MCP server as his starting point. It was best at bulk jobs like flagging every clip shorter than 50 frames or splitting the media pool into timelines by file name, and slower than clicking for one off tasks",
+   "quote": "Simple, repetitive tasks are fast as hell, but more complex work is still slow enough that you spend more time waiting and debugging than actually saving time",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "krafie-premiere",
+   "tools": [
+    "mcp-bridge-for-adobe-premiere-pro",
+    "hyperframes-heygen"
+   ],
+   "problems": [
+    "cut-silences"
+   ],
+   "who": "Patryk",
+   "role": "writes the Krafie blog",
+   "source": "Krafie blog",
+   "kind": "blog",
+   "date": "2026-08-15",
+   "url": "https://krafie.com/blog/edit-videos-codex-premiere-pro-mcp",
+   "summary": "Had Codex cut pauses and repeats in a talking head video through the MCP Bridge for Adobe Premiere Pro, with HyperFrames for the graphics. The first pass took about 31 minutes and took a 16:22 sequence down to 10:37, then he fixed the rest with short timestamped notes",
+   "quote": "The first pass is a rough cut, not a finished video",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "durazgate-reel",
+   "tools": [
+    "mcp-bridge-for-adobe-premiere-pro"
+   ],
+   "problems": [
+    "long-to-shorts"
+   ],
+   "who": "durazgate-collab",
+   "role": "GitHub user",
+   "source": "GitHub pull request",
+   "kind": "github",
+   "date": "2026-08-28",
+   "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP/pull/88",
+   "summary": "Wrote a script on top of the MCP Bridge for Adobe Premiere Pro that builds a 45 second vertical Instagram Reels promo from a long interview episode: a new 9:16 sequence, 8 clips pulled by timecode, reframed, with chapter markers, while the master sequence stays untouched",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "cooperson-premiere",
+   "tools": [
+    "hyperframes-heygen"
+   ],
+   "problems": [
+    "motion-templates",
+    "cut-silences"
+   ],
+   "who": "Jason Cooperson",
+   "role": "YouTuber",
+   "source": "YouTube video, summarized by Modern Creator",
+   "kind": "youtube",
+   "date": "2026-07-24",
+   "url": "https://moderncreator.app/2026-07-24-jason-cooperson-i-taught-claude-to-edit-in-premiere-pro",
+   "summary": "Used Claude with a Premiere Pro MCP and HyperFrames to cut about 9 minutes of raw footage into a 4 minute rough cut in roughly 15 minutes, and to build an animated Mars and Earth graphic from one detailed prompt. He still did a quick grain and contrast pass by hand",
+   "quote": "Claude video editor does not replace creativity",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "leadtimelabs-ae",
+   "tools": [
+    "after-effects-mcp-dakkshin"
+   ],
+   "problems": [
+    "motion-templates",
+    "earn-more"
+   ],
+   "who": "u/leadtimelabs",
+   "role": "Reddit user",
+   "source": "r/ClaudeAI",
+   "kind": "reddit",
+   "date": "2026-08-28",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1w0pm56/anyone_here_that_made_good_motion_graphic_videos/",
+   "summary": "Uses Dakkshin's After Effects MCP mostly through its runScriptFile tool, so Claude writes ExtendScript and After Effects runs it. They make medical device training videos in many parts and languages, so asks like a shorter ending or 5 language versions become a quick rebuild instead of an afternoon of keyframing",
+   "quote": "Claude scripts After Effects for you, and you stay the director",
+   "verified_via": "search index copy, Reddit blocks direct fetches",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "zenn-remotion-ad",
+   "tools": [
+    "remotion-agent-skills-official"
+   ],
+   "problems": [
+    "motion-templates",
+    "earn-more"
+   ],
+   "who": "jeong",
+   "role": "developer, Zenn",
+   "source": "Zenn",
+   "kind": "blog",
+   "date": "2026-07-28",
+   "url": "https://zenn.dev/jeong/articles/4dfa08842991fd?locale=en",
+   "summary": "Delivered a 30 second ad for a real project without opening an editor, using Remotion with the official Agent Skills and Claude Code. Porting an earlier 35 second ad with 7 scenes took Claude Code under an hour",
+   "quote": "Text changes become one line of code, and exporting becomes a single command",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "blender-cupholder",
+   "tools": [
+    "mcp-for-blender-formerly-blender-mcp"
+   ],
+   "problems": [
+    "motion-templates"
+   ],
+   "who": "u/AlarmingLength42",
+   "role": "Reddit user",
+   "source": "r/ClaudeAI",
+   "kind": "reddit",
+   "date": "2025-05-05",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1kfpuzr/blender_mcp_is_blowing_my_mind/",
+   "summary": "Asked Claude through Blender MCP to make a cup holder for a big Yeti thermos and look up its size online. A few minutes later there was a 3D model ready to print",
+   "verified_via": "search index copy, Reddit blocks direct fetches",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "blender-clock",
+   "tools": [
+    "mcp-for-blender-formerly-blender-mcp"
+   ],
+   "problems": [
+    "motion-templates"
+   ],
+   "who": "u/promptasaurusrex",
+   "role": "Reddit user",
+   "source": "r/LocalLLaMA",
+   "kind": "reddit",
+   "date": "2025-04-18",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1k2ilye/blender_mcp_can_anyone_actually_get_good_results/",
+   "summary": "Set up blender-mcp with Open WebUI and GPT 4.1 and got an analog clock showing the current time, but found tool calls hit and miss beyond simple tests",
+   "verified_via": "search index copy, Reddit blocks direct fetches",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "podcli-deeptech",
+   "tools": [
+    "podcli"
+   ],
+   "problems": [
+    "long-to-shorts",
+    "auto-captions"
+   ],
+   "who": "nmbrthirteen",
+   "role": "the maker of podcli",
+   "source": "GitHub pull request",
+   "kind": "github",
+   "date": "2026-10-01",
+   "url": "https://github.com/nmbrthirteen/podcli/pull/242",
+   "summary": "The maker of podcli renders vertical clips for the Deeptech Decoded podcast with it and fixes what shows up in those real renders, like the crop landing on a wall when a clip switches from full screen to split screen",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "rymalia-ffmpeg",
+   "tools": [
+    "ffmpeg-skill"
+   ],
+   "problems": [
+    "auto-captions",
+    "batch-export"
+   ],
+   "who": "rymalia",
+   "role": "GitHub user",
+   "source": "GitHub issue",
+   "kind": "github",
+   "date": "2026-10-12",
+   "url": "https://github.com/kajisho5/ffmpeg-skill/issues/326",
+   "summary": "Uses ffmpeg-skill on talking head videos with a webcam or screen recording picture in picture, which also get reframed, captioned, loudness normalized and exported for a platform, and asked for that whole job to fit in one project file",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "windzu-openchatcut",
+   "tools": [
+    "openchatcut"
+   ],
+   "problems": [
+    "cut-silences"
+   ],
+   "who": "windzu",
+   "role": "GitHub user",
+   "source": "GitHub issue",
+   "kind": "github",
+   "date": "2026-09-28",
+   "url": "https://github.com/0xsline/OpenChatCut/issues/185",
+   "summary": "Runs OpenChatCut on a Linux home server and edits from a browser on the home network with the built in Codex agent. Uploading and timeline editing worked, importing files already on the server did not yet",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "pvc-jumper",
+   "tools": [
+    "jumper-mcp"
+   ],
+   "problems": [
+    "organize-media"
+   ],
+   "who": "Iain Anderson",
+   "role": "reviewer, ProVideo Coalition",
+   "source": "ProVideo Coalition",
+   "kind": "blog",
+   "date": "2024-11-06",
+   "url": "https://www.provideocoalition.com/review-ai-driven-video-search-with-jumper/",
+   "summary": "Tested the Jumper app in Final Cut Pro and Premiere Pro on his own footage. Searching for St Pauls or Times Square found the right shots, and speech search found every interview where people said summit. This review is from before Jumper added its MCP server",
+   "quote": "If you're an editor with a large collection of b-roll that you spend a lot of time trawling through, or a documentary maker with weeks worth of clips you've been meaning to watch and then log, this could be life changing",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "levine-premiere-dailies",
+   "tools": [
+    "adb-mcp-photoshop-premiere"
+   ],
+   "problems": [
+    "organize-media"
+   ],
+   "who": "Jason Levine",
+   "role": "YouTube",
+   "source": "YouTube",
+   "kind": "youtube",
+   "date": "2025-08-28",
+   "url": "https://www.youtube.com/watch?v=L_aon3K6ElI",
+   "summary": "Used Claude with Mike Chambers' MCP tools for Premiere (media-utils-mcp, which pairs with adb-mcp) to import a multi day shoot and sort it into bins, sequences and selects with markers, then compare the selects with the storyboard stills",
+   "quote": "talking to Claude means being very explicit, and it definitely takes getting used to",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "unicef-plainly",
+   "tools": [
+    "plainly-videos-mcp-official"
+   ],
+   "problems": [
+    "motion-templates",
+    "earn-more"
+   ],
+   "who": "UNICEF Australia",
+   "role": "Plainly customer",
+   "source": "Plainly case study",
+   "kind": "case study",
+   "date": null,
+   "url": "https://www.plainlyvideos.com/success-stories/unicef",
+   "summary": "Their team designed one After Effects template and rendered 20,000 personalized donor thank you videos from a CSV file. This used the Plainly platform itself, not the MCP server, and the case study is written by Plainly",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "sixtimenight-vectcut",
+   "tools": [
+    "vectcutapi-capcut-jianying-api"
+   ],
+   "problems": [
+    "earn-more",
+    "auto-captions"
+   ],
+   "who": "@Sixtimenight",
+   "role": "creator, in Chinese",
+   "source": "jxxy.net",
+   "kind": "blog",
+   "date": "2026-08-01",
+   "url": "https://www.jxxy.net/ai/articles/sixtimenight-codex-vectcutapi-quotes-video/",
+   "summary": "Had Codex drive Jianying, the Chinese version of CapCut, through VectCutAPI to mass produce quote videos for Douyin. Once the first template worked, 7 more videos took 4 minutes, and each new one takes under 2 minutes. Anything off gets fixed by hand in the draft",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "macky-premiere",
+   "tools": [],
+   "problems": [
+    "auto-captions",
+    "cut-silences",
+    "earn-more"
+   ],
+   "who": "Macky",
+   "role": "runs a video company in Japan, in Japanese",
+   "source": "note",
+   "kind": "blog",
+   "date": "2026-08-13",
+   "url": "https://note.com/macky_creators/n/n5940c91cd0b4",
+   "summary": "Connected Claude to Premiere Pro so the AI cuts silences and flubs, adds synced captions and music, and a person does the final check. They delivered 4 short dramas to paying clients this way",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "dalbee-premiere",
+   "tools": [],
+   "problems": [
+    "cut-silences"
+   ],
+   "who": "Dalbee",
+   "role": "video editor in Korea, in Korean",
+   "source": "thedalbee",
+   "kind": "blog",
+   "date": "2026-06-15",
+   "url": "https://thedalbee.com/wiki/ppro/mcp-to-cli",
+   "summary": "Tried Claude through an MCP connection to cut silences in a 2 hour 13 minute recording. The connection kept dropping, so he moved to a small command line tool, and the same rough cut went from 5 manual fixes to 1",
+   "verified_on": "2026-10-17"
+  },
+  {
+   "id": "clairevo-shorts",
+   "tools": [],
+   "problems": [
+    "auto-captions",
+    "long-to-shorts"
+   ],
+   "who": "Claire Vo",
+   "role": "host of How I AI",
+   "source": "clairevo.com",
+   "kind": "blog",
+   "date": "2026-09-22",
+   "url": "https://clairevo.com/ai-workflows/edit-and-publish-youtube-shorts-with-codex-and-ffmpeg",
+   "summary": "Used Codex and FFmpeg to turn two How I AI recordings into 8 captioned vertical Shorts, then had it upload them in YouTube Studio after she approved each one",
+   "quote": "The biggest improvement came from giving it an actual editing brief",
+   "verified_on": "2026-10-17"
+  }
+ ]
+}

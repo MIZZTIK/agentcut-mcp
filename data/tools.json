@@ -1,0 +1,2566 @@
+[
+ {
+  "slug": "after-effects-mcp-dakkshin",
+  "name": "After Effects MCP (Dakkshin)",
+  "kind": "MCP server",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "Lets an AI assistant create compositions, text, shape and solid layers, set keyframes and properties, and apply expressions in a running After Effects project.",
+  "setup_difficulty": "medium",
+  "supported_versions": "After Effects 2022 or later; Node.js 14+",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Applies JavaScript expressions and ExtendScript inside your open project. Save a copy first.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install Node.js (v14 or later).",
+   "Clone the repo and run the npm install and build steps from the README.",
+   "Install the bridge panel/script into After Effects as the README describes.",
+   "Add the server to your MCP client config (Claude Desktop, Claude Code, etc.).",
+   "Open After Effects, start the bridge, then ask your assistant to build a comp."
+  ],
+  "repo": "Dakkshin/after-effects-mcp",
+  "url": "https://github.com/Dakkshin/after-effects-mcp",
+  "author": "Dakkshin",
+  "stars": 763,
+  "last_updated": "2026-04-01",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP Server for Adobe After Effects. Enables remote control (compositions, text, shapes, solids, properties) via the Model Context Protocol using ExtendScript.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "mcp-aftereffects-kumo-productions",
+  "name": "mcp-aftereffects (Kumo Productions)",
+  "kind": "MCP server",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "TypeScript MCP server that inspects and edits projects, comps and layers in a running After Effects instance and can trigger renders; changes are grouped so they undo atomically.",
+  "setup_difficulty": "easy",
+  "supported_versions": "After Effects 2024 / 2025 / 2026 on Windows or macOS; Node.js 24+",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Optional arbitrary-ExtendScript execution exists but the README flags it with a caution; leave it off unless you need it.",
+   "On macOS, grants your MCP client Automation permission to control After Effects.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install Node.js 24 or newer.",
+   "Add the server to your MCP client using the command in the README.",
+   "Open After Effects (it auto-detects 2026, then 2025, then 2024).",
+   "On macOS, approve the Automation prompt (System Settings > Privacy & Security > Automation).",
+   "Ask your assistant to inspect the open project."
+  ],
+  "repo": "kumoproductions/mcp-aftereffects",
+  "url": "https://github.com/kumoproductions/mcp-aftereffects",
+  "author": "kumoproductions",
+  "stars": 122,
+  "last_updated": "2026-10-16",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "TypeScript MCP server for Adobe After Effects (Windows & macOS) — project/comp/layer introspection, atomic undo-grouped operations, JSON project export/import, and single-frame rendering via file IPC.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "ae-mcp-junkdoge-joe",
+  "name": "ae-mcp (JUNKDOGE-JOE)",
+  "kind": "MCP server + CEP panel",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "A CEP extension that connects a running After Effects to AI. You can chat inside the panel or connect external agents; it runs ExtendScript for general operations and native AEGP tools for exact time/object targeting, with preview and a reusable tool library.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Release v0.11.0 at time of listing; AE version not stated",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Can run arbitrary ExtendScript inside the host app (full access to your project and, via ExtendScript, your files). Review what the agent sends.",
+   "Ships a native plug-in component alongside the CEP panel."
+  ],
+  "setup_steps": [
+   "Download the latest release from the GitHub Releases page.",
+   "Install the CEP extension and native plug-in as the README describes (it also offers a copy-paste setup prompt for your MCP client).",
+   "Restart After Effects and open the panel.",
+   "Connect your MCP client and run ae_status to confirm."
+  ],
+  "repo": "JUNKDOGE-JOE/after-effects-mcp",
+  "url": "https://github.com/JUNKDOGE-JOE/after-effects-mcp",
+  "author": "JUNKDOGE-JOE",
+  "stars": 85,
+  "last_updated": "2026-10-11",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "AI-powered Adobe After Effects automation via MCP. Chat in a CEP panel or connect external agents, with 16 tools for editing, previews, recovery, reusable scripts, and multi-instance workflows.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "ae-mcp-bridge",
+  "name": "AE MCP Bridge",
+  "kind": "MCP server + CEP panel",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "Live connection that lets an AI read your project, look at rendered frames, and change keyframes, expressions and effects while AE is open. Every change is one undo step.",
+  "setup_difficulty": "medium",
+  "supported_versions": "After Effects 2022 (22.0)+ on macOS or Windows; Node.js 18+; ffmpeg optional",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Installs an unsigned CEP panel, which requires turning on Adobe's CEP debug mode (PlayerDebugMode).",
+   "Edits the live project; each action is wrapped in an undo group."
+  ],
+  "setup_steps": [
+   "Install Node.js 18+ (and ffmpeg if you want motion review/contact sheets).",
+   "Clone the repo and run ./install.sh (macOS) or install.cmd (Windows) to link the panel and enable unsigned extensions.",
+   "Add the server to your MCP client.",
+   "Open After Effects and the panel, then start asking."
+  ],
+  "repo": "solomondivyananth/aftereffects-mcp",
+  "url": "https://github.com/solomondivyananth/aftereffects-mcp",
+  "author": "solomondivyananth",
+  "stars": 65,
+  "last_updated": "2026-10-05",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "An MCP server that lets AI read, view and edit a live Adobe After Effects project — inspect comps, render frames, write keyframes and expressions, and build projects end to end. Works with Claude Code or any MCP client.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "after-effects-mcp-heroicswan",
+  "name": "After Effects MCP (HeroicSwan)",
+  "kind": "MCP server",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "Production-minded AE MCP server with a headless startup bridge, high-level tools plus a JSX escape hatch, frame capture as images, and render helpers for building and reviewing motion graphics.",
+  "setup_difficulty": "medium",
+  "supported_versions": "After Effects 2022+; Node.js 20+",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Requires enabling 'Allow Scripts to Write Files and Access Network' in After Effects preferences.",
+   "JSX escape hatch can run arbitrary scripts."
+  ],
+  "setup_steps": [
+   "Install Node.js 20+.",
+   "In AE: Edit > Preferences > Scripting & Expressions > enable 'Allow Scripts to Write Files and Access Network'.",
+   "Follow docs/INSTALLATION.md in the repo to install the bridge.",
+   "Register the server in your MCP client and open a project."
+  ],
+  "repo": "HeroicSwan/after-effects-mcp",
+  "url": "https://github.com/HeroicSwan/after-effects-mcp",
+  "author": "HeroicSwan",
+  "stars": 42,
+  "last_updated": "2026-07-20",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Model Context Protocol server for Adobe After Effects, motion graphics, editorial planning, QA, and rendering",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "ae-mcp-70-tools",
+  "name": "AE-MCP (70+ tools)",
+  "kind": "MCP server + CEP panel",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "70+ tools covering comps, layers, animation, effects and expressions so an assistant like Claude can drive After Effects end to end.",
+  "setup_difficulty": "medium",
+  "supported_versions": "After Effects 2024 or later; Node.js 18+; macOS or Windows",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Executes ExtendScript in After Effects through its CEP panel.",
+   "Installs an unsigned CEP panel, which requires turning on Adobe's CEP debug mode (PlayerDebugMode)."
+  ],
+  "setup_steps": [
+   "Install Node.js 18+.",
+   "Install the CEP extension with scripts/install-cep.sh (macOS) or scripts\\install-cep.bat (Windows).",
+   "Add the server to claude_desktop_config.json (paths are in the README).",
+   "Start After Effects 2024+, open the panel, then connect."
+  ],
+  "repo": "ishu86/after-effects-mcp",
+  "url": "https://github.com/ishu86/after-effects-mcp",
+  "author": "ishu86",
+  "stars": 42,
+  "last_updated": "2026-10-08",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server that enables AI assistants like Claude to automate Adobe After Effects. Features 70+ tools covering compositions, layers, keyframes, expressions, effects, and pre-built motion graphics templates (lower thirds, title cards, transitions)",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "after-effects-mcp-engine-room",
+  "name": "After Effects MCP (Engine Room)",
+  "kind": "MCP server",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "Describe an animation (lower third, logo reveal, counter) and it builds editable layers, keyframes, easing, effects, expressions and text in your project.",
+  "setup_difficulty": "easy",
+  "supported_versions": "After Effects 2026 on macOS or Windows; Node 22+ for editor clients",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Includes run_jsx, which runs arbitrary ExtendScript.",
+   "macOS builds are signed and notarized; the Windows build is unsigned (SmartScreen may warn)."
+  ],
+  "setup_steps": [
+   "Install via the npm package @engine-room/after-effects-mcp or the installer described in the README.",
+   "Restart After Effects 2026.",
+   "Connect Claude Code, Cursor, Codex or another MCP client.",
+   "Ask for an animation and inspect the result in your timeline."
+  ],
+  "repo": "Engine-Room-Games/after-effects-mcp",
+  "url": "https://github.com/Engine-Room-Games/after-effects-mcp",
+  "author": "Engine-Room-Games",
+  "stars": 34,
+  "last_updated": "2026-10-17",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Control Adobe After Effects with AI — describe the animation you want and it gets built: layers, keyframes, effects, expressions and text, all editable afterwards.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "aftr",
+  "name": "aftr",
+  "kind": "CLI + MCP server",
+  "apps": [
+   "after-effects",
+   "ffmpeg"
+  ],
+  "what_it_does": "'Puppeteer for After Effects': a Node controller sends JSON commands to a CEP panel that runs them as ExtendScript, plus a spec-driven pipeline that builds clips and self-corrects them by rendering.",
+  "setup_difficulty": "medium",
+  "supported_versions": "After Effects 2024 to 2026; Node 18+; ffmpeg on PATH",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Self-signs and deploys a CEP panel into After Effects.",
+   "Runs ExtendScript generated from agent commands."
+  ],
+  "setup_steps": [
+   "Install Node 18+ and ffmpeg.",
+   "Run npx aftr-studio controller (or pip install aftr-studio).",
+   "Install the panel into AE with the README's one-command sign-and-deploy step.",
+   "Use it from Claude Code."
+  ],
+  "repo": "Arman-Luthra/aftr",
+  "url": "https://github.com/Arman-Luthra/aftr",
+  "author": "Arman-Luthra",
+  "stars": 24,
+  "last_updated": "2026-07-13",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Puppeteer for After Effects. Use AE with Claude Code to make production-ready videos.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "after-effects-mcp-enhanced-multilingual",
+  "name": "After Effects MCP (Enhanced Multilingual)",
+  "kind": "MCP server",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "Create and inspect comps and layers, animate, apply effects and presets, manage masks and cameras, render in the background, and run arbitrary ExtendScript. Adds first-class Arabic/RTL text support.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Windows or macOS; Node.js 18+; AE version not stated",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "execute-script runs any ExtendScript.",
+   "Requires enabling 'Allow Scripts to Write Files and Access Network' in After Effects preferences."
+  ],
+  "setup_steps": [
+   "Install Node.js 18+.",
+   "In AE preferences enable 'Allow Scripts to Write Files and Access Network'.",
+   "Install the bridge script per README and build the server.",
+   "Run check-bridge to confirm versionMatch: true."
+  ],
+  "repo": "a-y-ibrahim/after-effects-mcp",
+  "url": "https://github.com/a-y-ibrahim/after-effects-mcp",
+  "author": "a-y-ibrahim",
+  "stars": 22,
+  "last_updated": "2026-10-10",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server for controlling Adobe After Effects from AI clients (Claude, etc.) - ExtendScript execution, background rendering, deep project/layer inspection, and first-class Arabic/RTL & multilingual support. 47 tools.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "after-effects-mcp-vision",
+  "name": "after-effects-mcp-vision",
+  "kind": "MCP server + CEP panel",
+  "apps": [
+   "after-effects",
+   "illustrator"
+  ],
+  "what_it_does": "Lets an agent build in a live After Effects or Illustrator session, then capture and look at the pixels it made so it can correct itself.",
+  "setup_difficulty": "medium",
+  "supported_versions": "After Effects 2022 (22.0)+ or Illustrator 2023 (27.0)+, macOS or Windows",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Token required on every request (per README security section).",
+   "Won't overwrite a saved .aep unless overwrite: true is passed.",
+   "Unsigned first-run warnings on macOS 15+ and Windows."
+  ],
+  "setup_steps": [
+   "Follow docs/INSTALL.md to install the CEP extension and server.",
+   "Approve first-run warnings (macOS: Privacy & Security > Open Anyway).",
+   "Confirm the server returns your After Effects version.",
+   "Connect your agent."
+  ],
+  "repo": "VolksRat71/after-effects-mcp-vision",
+  "url": "https://github.com/VolksRat71/after-effects-mcp-vision",
+  "author": "VolksRat71",
+  "stars": 6,
+  "last_updated": "2026-10-15",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server and CEP extension that lets an AI agent build in a live After Effects or Illustrator session, then look at what it made. 16 After Effects and 10 Illustrator tools addressed by stable id, capture so an agent can check its own work, and a footage inventory for external tools. AE 2022+ and Illustrator 2023+, macOS and Windows.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "plainly-videos-mcp-official",
+  "name": "Plainly Videos MCP (official)",
+  "kind": "MCP server (cloud)",
+  "apps": [
+   "after-effects",
+   "official-mcp"
+  ],
+  "what_it_does": "Lets agents browse your Plainly After Effects templates, see required parameters and previews, and render them in Plainly's cloud.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Node.js 18+",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "Needs a Plainly API key; renders run in Plainly's cloud (paid service).",
+   "Store the key in your MCP config, not in prompts."
+  ],
+  "setup_steps": [
+   "Create a Plainly API key in your Plainly account.",
+   "Add the server to your MCP client with PLAINLY_API_KEY set.",
+   "Ask the agent to list renderable templates and their parameters."
+  ],
+  "repo": "plainly-videos/mcp-server",
+  "url": "https://github.com/plainly-videos/mcp-server",
+  "author": "plainly-videos",
+  "stars": 6,
+  "last_updated": "2026-09-21",
+  "license": "unknown",
+  "archived": false,
+  "github_description": "Model Context Protocol (MCP) server for video automation with Plainly Videos API (Adobe After Effects automation).",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "after-effects-codex-agent-rules",
+  "name": "After Effects Codex Agent rules",
+  "kind": "Agent skill",
+  "apps": [
+   "after-effects"
+  ],
+  "what_it_does": "Codex operating rules and quality references for After Effects work through an MCP runtime. It is guidance for the agent, not a bridge by itself.",
+  "setup_difficulty": "easy",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Needs a separate After Effects MCP server to actually change projects."
+  ],
+  "setup_steps": [
+   "Install an After Effects MCP server first.",
+   "Add these rules/skills to your Codex setup as the README describes."
+  ],
+  "repo": "GUNMIN-KIM/after-effects-codex-agent",
+  "url": "https://github.com/GUNMIN-KIM/after-effects-codex-agent",
+  "author": "GUNMIN-KIM",
+  "stars": 23,
+  "last_updated": "2026-09-25",
+  "license": "unknown",
+  "archived": false,
+  "github_description": "Codex operating rules and quality references for Adobe After Effects workflows using an MCP runtime",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "mcp-bridge-for-adobe-premiere-pro",
+  "name": "MCP Bridge for Adobe Premiere Pro",
+  "kind": "MCP server + CEP panel",
+  "apps": [
+   "premiere-pro"
+  ],
+  "what_it_does": "283 Premiere tools exposed through search_tools/invoke_tool, plus context resources and guided prompts, to operate local Premiere projects from Codex, Claude Code or Claude Desktop.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Node.js 20+; CEP bridge supported, UXP experimental; Premiere version not stated",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Installs a CEP panel into Premiere.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install Node.js 20+.",
+   "Install the npm package and run premiere-pro-mcp --install-cep.",
+   "Restart Premiere, open Window > Extensions > MCP Bridge (CEP), set the bridge directory and start it.",
+   "Connect your MCP client."
+  ],
+  "repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
+  "url": "https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP",
+  "author": "hetpatel-11",
+  "stars": 723,
+  "last_updated": "2026-10-13",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "mcp-for-adobe-premiere-pro-leancoderkavy",
+  "name": "MCP for Adobe Premiere Pro (leancoderkavy)",
+  "kind": "MCP server",
+  "apps": [
+   "premiere-pro",
+   "after-effects"
+  ],
+  "what_it_does": "Local-first Premiere automation through Adobe's documented UXP and CEP/ExtendScript APIs: AI-assisted editing, project organization and export checks; also includes an After Effects MOGRT studio.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Premiere Pro 2020-2026 on Windows and macOS",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Installs a CEP connector; optional authenticated UXP connection.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install the package and run premiere-pro-mcp --install-cep.",
+   "Restart Premiere Pro and open the connector panel.",
+   "Add the server to your MCP client.",
+   "Check the published package facts page linked in the README to confirm version."
+  ],
+  "repo": "leancoderkavy/premiere-pro-mcp",
+  "url": "https://github.com/leancoderkavy/premiere-pro-mcp",
+  "author": "leancoderkavy",
+  "stars": 408,
+  "last_updated": "2026-10-18",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Adobe Premiere Pro MCP — independent, local-first server for supported workflows. Connect Claude, Codex, or Cursor through a local CEP bridge.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "premierpro-mcp-server-ayushozha",
+  "name": "PremierPro MCP Server (ayushozha)",
+  "kind": "MCP server",
+  "apps": [
+   "premiere-pro"
+  ],
+  "what_it_does": "Open-source bridge for timeline, media, audio, effects, captions, graphics templates and export: inspection, sequence versioning, import, placement, trim, ripple, markers.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Targets Premiere 23.x-26.x; 26.5.2 tested on macOS arm64 for 8 core workflows; broader matrix pending",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "README says arbitrary script/shell/URL/clipboard surfaces are not certified. Treat as experimental.",
+   "Multi-language stack (Go, Rust, Python, TypeScript) to build."
+  ],
+  "setup_steps": [
+   "Clone the repo and follow its build steps (several languages involved).",
+   "Install the CEP bridge into Premiere.",
+   "Connect your MCP client and start with read-only inspection tools."
+  ],
+  "repo": "ayushozha/AdobePremiereProMCP",
+  "url": "https://github.com/ayushozha/AdobePremiereProMCP",
+  "author": "ayushozha",
+  "stars": 124,
+  "last_updated": "2026-10-05",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "An open-source bridge between AI assistants and Adobe Premiere Pro, for supported editing workflows. Go, Rust, Python, and TypeScript.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "premiere-pro-mcp-server-170-tools",
+  "name": "Premiere Pro MCP Server (170+ tools)",
+  "kind": "MCP server + CEP panel",
+  "apps": [
+   "premiere-pro"
+  ],
+  "what_it_does": "170+ tools for editing, effects, captions and export via a WebSocket-to-CEP-to-ExtendScript bridge; optional ElevenLabs voiceover.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Premiere Pro 2023+ (tested on 2026); Node.js 18+; Windows only",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Installs an unsigned CEP panel, which requires turning on Adobe's CEP debug mode (PlayerDebugMode).",
+   "Raw ExtendScript and QE DOM access.",
+   "Optional ElevenLabs API key for voiceover."
+  ],
+  "setup_steps": [
+   "Windows only. Install Node.js 18+.",
+   "Clone the repo and run the automatic install (enables CEP debug mode and symlinks the panel).",
+   "Configure Claude Desktop/Code or Codex.",
+   "Open Premiere and the panel, then connect."
+  ],
+  "repo": "antipaster/Adobe-Premiere-Pro-MCP",
+  "url": "https://github.com/antipaster/Adobe-Premiere-Pro-MCP",
+  "author": "antipaster",
+  "stars": 38,
+  "last_updated": "2026-08-25",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Control Adobe Premiere Pro from Claude/Codex with 170+ editing tools via Model Context Protocol",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "premiere-pro-mcp-ppmcp",
+  "name": "Premiere Pro MCP (PPMCP)",
+  "kind": "MCP server + UXP panel",
+  "apps": [
+   "premiere-pro"
+  ],
+  "what_it_does": "UXP-first MCP for real timeline edits, audio and export from Claude or Cursor, with an optional CEP text bridge.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Windows setup via PowerShell; Node 18+ if building from source; Premiere version not stated",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Requires Adobe UXP Developer Tool to load the panel."
+  ],
+  "setup_steps": [
+   "Download the Setup ZIP from Releases and run the PowerShell wizard.",
+   "Install Adobe UXP Developer Tool (free) and load plugin/manifest.json.",
+   "Point your MCP client at server/dist/index.js."
+  ],
+  "repo": "CaYatur/PremiereProMCP",
+  "url": "https://github.com/CaYatur/PremiereProMCP",
+  "author": "CaYatur",
+  "stars": 5,
+  "last_updated": "2026-10-15",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "UXP-first MCP for Adobe Premiere Pro — AI timeline edits, audio & export via Claude/Cursor. Optional CEP bridge only for editable titles.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "premiere-pro-mcp-execute-script",
+  "name": "Premiere Pro MCP (execute-script)",
+  "kind": "MCP server + UXP plugin",
+  "apps": [
+   "premiere-pro"
+  ],
+  "what_it_does": "Exposes a single execute-script tool: the model writes JavaScript against the Premiere Pro UXP API on the fly, so anything the API can do is reachable.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Premiere Pro 2025 (v25.3.0+); Node.js 18+",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Runs arbitrary JavaScript generated by the model inside Premiere. Use on copies.",
+   "UXP Developer Tool must stay open while in use."
+  ],
+  "setup_steps": [
+   "Install Node.js 18+ and Adobe UXP Developer Tool (Creative Cloud).",
+   "In UXP Developer Tool, Add Plugin > src/plugin/manifest.json and load it.",
+   "Register the server in your MCP client."
+  ],
+  "repo": "nepfaff/premiere-pro-mcp",
+  "url": "https://github.com/nepfaff/premiere-pro-mcp",
+  "author": "nepfaff",
+  "stars": 5,
+  "last_updated": "2026-02-10",
+  "license": "unknown",
+  "archived": false,
+  "github_description": "MCP server for Adobe Premiere Pro — execute arbitrary JavaScript via the UXP API",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "adb-mcp-photoshop-premiere",
+  "name": "adb-mcp (Photoshop + Premiere)",
+  "kind": "MCP server + UXP plugin",
+  "apps": [
+   "premiere-pro",
+   "photoshop"
+  ],
+  "what_it_does": "Proof of concept for AI control of Photoshop and Premiere via a Python MCP server, a command proxy, and a UXP plugin. Not endorsed or supported by Adobe.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Photoshop 26.0+ (Premiere version see README); Python 3",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Proof-of-concept quality, per the README.",
+   "Runs a local proxy server between the MCP server and the Adobe plugin."
+  ],
+  "setup_steps": [
+   "Install Python 3 and Adobe UXP Developer Tool.",
+   "Start the command proxy server.",
+   "Load the Premiere/Photoshop UXP plugin in UXP Developer Tool.",
+   "Run the MCP server and connect Claude Desktop."
+  ],
+  "repo": "mikechambers/adb-mcp",
+  "url": "https://github.com/mikechambers/adb-mcp",
+  "author": "mikechambers",
+  "stars": 728,
+  "last_updated": "2026-07-08",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-mcp-server-samuelgursky",
+  "name": "DaVinci Resolve MCP Server (samuelgursky)",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Lets AI assistants control Resolve through the official Scripting API: full API coverage plus guarded helpers for editing, media pool organization, render setup, review markers, grading, Fusion and Fairlight.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Studio (external scripting). Free-edition in-app bridge measured on 21.0.x only.",
+  "resolve_edition": "studio",
+  "pricing": "free",
+  "safety_notes": [
+   "Free-edition path: Resolve 21.1 moved Python menu scripting to Studio (per samuelgursky/davinci-resolve-mcp and 2sem/davinci-resolve-lite-mcp READMEs), so free-edition bridges that rely on the Scripts menu may not work on 21.1+.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "In Resolve Studio set Preferences > General > External scripting using > Local.",
+   "Run the npm launcher; it installs a managed copy, creates a virtual env and detects Resolve paths.",
+   "Let the installer configure your client (Claude Desktop, Claude Code, Cursor, Codex CLI and more).",
+   "Open a project and ask the assistant to list timelines."
+  ],
+  "repo": "samuelgursky/davinci-resolve-mcp",
+  "url": "https://github.com/samuelgursky/davinci-resolve-mcp",
+  "author": "samuelgursky",
+  "stars": 3636,
+  "last_updated": "2026-10-19",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server integration for DaVinci Resolve Studio",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "resolve-claude-mcp",
+  "name": "Resolve Claude MCP",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Connects Resolve Studio to Claude for editing, color, Fusion compositing and more via the native scripting API; optional local transcription and window screenshots on macOS.",
+  "setup_difficulty": "medium",
+  "supported_versions": "DaVinci Resolve Studio 18.0+",
+  "resolve_edition": "studio",
+  "pricing": "free",
+  "safety_notes": [
+   "Exposes a tool that runs arbitrary Python inside Resolve. Review what the agent sends.",
+   "README: for testing and experimentation, not production.",
+   "Transcription is Apple Silicon only; screenshots macOS only."
+  ],
+  "setup_steps": [
+   "Install Resolve Studio 18+ and enable local external scripting.",
+   "Install the Python package per the README.",
+   "Add the server to Claude's config and open Resolve."
+  ],
+  "repo": "barckley75/resolve-claude-mcp",
+  "url": "https://github.com/barckley75/resolve-claude-mcp",
+  "author": "barckley75",
+  "stars": 384,
+  "last_updated": "2026-05-14",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Connect DaVinci Resolve Studio to Claude AI through the Model Context Protocol (MCP)",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-mcp-bridge-free-version",
+  "name": "DaVinci Resolve MCP Bridge (Free-version)",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Read/write bridge claiming 155 of 162 tools work on Resolve Free, with local CPU replacements (transcription, vocal isolation, background removal) for Studio-only Neural Engine features.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Resolve Free or Studio; Resolve version not stated",
+  "resolve_edition": "both",
+  "pricing": "free",
+  "safety_notes": [
+   "Downloads open-source AI models on first use.",
+   "Resolve 21.1 moved Python menu scripting to Studio (per samuelgursky/davinci-resolve-mcp and 2sem/davinci-resolve-lite-mcp READMEs), so free-edition bridges that rely on the Scripts menu may not work on 21.1+.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install per README and add the server to Cursor or Claude.",
+   "Open Resolve and start the in-app bridge.",
+   "Try a simple command like adding a marker."
+  ],
+  "repo": "hiteshK03/davinci-resolve-mcp",
+  "url": "https://github.com/hiteshK03/davinci-resolve-mcp",
+  "author": "hiteshK03",
+  "stars": 139,
+  "last_updated": "2026-03-28",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Control DaVinci Resolve from AI assistants (Cursor, Claude) via MCP. Full read + write bridge with 44 tools and local Whisper transcription.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-mcp-apvlv",
+  "name": "DaVinci Resolve MCP (apvlv)",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Project management, timeline creation/switching, media pool import and folders, Fusion node helpers, page navigation, plus execute_python and execute_lua.",
+  "setup_difficulty": "medium",
+  "supported_versions": "unknown (uses external scripting API, Studio)",
+  "resolve_edition": "studio",
+  "pricing": "free",
+  "safety_notes": [
+   "execute_python and execute_lua run arbitrary code in Resolve."
+  ],
+  "setup_steps": [
+   "Enable external scripting in Resolve Studio.",
+   "Install the server per README and register it in your MCP client."
+  ],
+  "repo": "apvlv/davinci-resolve-mcp",
+  "url": "https://github.com/apvlv/davinci-resolve-mcp",
+  "author": "apvlv",
+  "stars": 79,
+  "last_updated": "2026-04-07",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "A Model Context Protocol (MCP) server for interacting with DaVinci Resolve and Fusion",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "wasserman-s-unofficial-davinci-mcp",
+  "name": "Wasserman's Unofficial DaVinci MCP",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve",
+   "ffmpeg"
+  ],
+  "what_it_does": "Cut to the beat, match a reference look, tighten dialogue, hit loudness specs and build timelines, either live in Studio or by generating FCPXML/LUT import files for the free edition.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Live control needs Studio; file-based workflows work on Free",
+  "resolve_edition": "both",
+  "pricing": "free",
+  "safety_notes": [
+   "Every mutating tool defaults to dry_run=true and needs confirm=true to apply, a good safety design."
+  ],
+  "setup_steps": [
+   "Install per README.",
+   "Run resolve_capabilities to see your tier (free vs live).",
+   "On Free, import the generated FCPXML/LUT files; on Studio, apply edits live after reviewing dry runs."
+  ],
+  "repo": "wassermanproductions/unofficial-davinci-mcp",
+  "url": "https://github.com/wassermanproductions/unofficial-davinci-mcp",
+  "author": "wassermanproductions",
+  "stars": 36,
+  "last_updated": "2026-07-20",
+  "license": "Apache-2.0",
+  "archived": false,
+  "github_description": "Let any AI agent run DaVinci Resolve — MCP server with live Studio control, free-edition FCPXML/LUT workflows, reference color matching, beat-aware music cuts, dialogue tightening, broadcast-loudness mixes, editorial knowledge, and a local push-to-talk voice bridge. Apache-2.0.uggested Donation of $30 if you you can to help me keep making these too",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-ai-bridge-mcp",
+  "name": "DaVinci Resolve AI Bridge MCP",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Connects Claude, Codex, Cursor and others to the project open in Resolve (Free and Studio) for timeline editing.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Python 3.10+; Free and Studio (per README title)",
+  "resolve_edition": "both",
+  "pricing": "free",
+  "safety_notes": [
+   "Optional private ffmpeg download into the bridge's own environment.",
+   "Resolve 21.1 moved Python menu scripting to Studio (per samuelgursky/davinci-resolve-mcp and 2sem/davinci-resolve-lite-mcp READMEs), so free-edition bridges that rely on the Scripts menu may not work on 21.1+."
+  ],
+  "setup_steps": [
+   "Install Python 3.10+.",
+   "Run the one-line installer for macOS/Linux or PowerShell from the README (or install.py).",
+   "Start the bridge from Resolve's menu and connect your client."
+  ],
+  "repo": "flamexnreal/davinci-resolve-ai-bridge-mcp",
+  "url": "https://github.com/flamexnreal/davinci-resolve-ai-bridge-mcp",
+  "author": "flamexnreal",
+  "stars": 33,
+  "last_updated": "2026-10-17",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "DaVinci Resolve (Free Version and Studio) MCP server for Claude, Cursor, Codex, and Antigravity. Full timeline editing, cuts, camera zoom, and color grading.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-mcp-professional",
+  "name": "DaVinci MCP Professional",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Exposes the full Resolve scripting API but loads tool domains on demand, keeping token/context cost low.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Resolve Studio; Python 3.10+ installed system-wide",
+  "resolve_edition": "studio",
+  "pricing": "free",
+  "safety_notes": [
+   "GPL-3.0 license.",
+   "Windows needs a careful system-Python venv setup (see README)."
+  ],
+  "setup_steps": [
+   "Install Resolve Studio and system-wide Python 3.10+.",
+   "Create the venv from your system Python (uv venv on macOS/Linux).",
+   "Register the server in your MCP client."
+  ],
+  "repo": "hoyt-harness/davinci-mcp-professional",
+  "url": "https://github.com/hoyt-harness/davinci-mcp-professional",
+  "author": "hoyt-harness",
+  "stars": 25,
+  "last_updated": "2026-10-10",
+  "license": "GPL-3.0",
+  "archived": false,
+  "github_description": "Token-efficient MCP server for DaVinci Resolve Studio — kernel + domain architecture keeps context cost proportional to the work.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-mcp-440-tools",
+  "name": "DaVinci Resolve MCP (440+ tools)",
+  "kind": "MCP server + Claude skill",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Exposes the complete Resolve scripting API (440+ tools) plus a Claude Code skill: clip ops, color versions, CDL, stabilize, smart reframe, LUTs and app control.",
+  "setup_difficulty": "medium",
+  "supported_versions": "DaVinci Resolve or Studio v19.0+; Python 3.10+",
+  "resolve_edition": "unknown",
+  "pricing": "free",
+  "safety_notes": [
+   "Free-edition support depends on Resolve's scripting limits; see note.",
+   "Resolve 21.1 moved Python menu scripting to Studio (per samuelgursky/davinci-resolve-mcp and 2sem/davinci-resolve-lite-mcp READMEs), so free-edition bridges that rely on the Scripts menu may not work on 21.1+."
+  ],
+  "setup_steps": [
+   "Install Python 3.10+ and the PyPI package davinci-resolve-mcp.",
+   "Make sure Resolve's fusionscript library path is found (paths listed in README).",
+   "Add the server and skill to Claude Code."
+  ],
+  "repo": "lordhoell/davinci-resolve-mcp",
+  "url": "https://github.com/lordhoell/davinci-resolve-mcp",
+  "author": "lordhoell",
+  "stars": 19,
+  "last_updated": "2026-04-03",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server + Claude Code skill exposing the complete DaVinci Resolve scripting API (440+ tools) for AI-assisted video editing, color grading, and rendering",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "dvr-resolve-cli-library-mcp",
+  "name": "dvr (Resolve CLI + library + MCP)",
+  "kind": "CLI + MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Declarative CLI, typed Python library and MCP server for Resolve editing, color and render automation; fixes the macOS LAN-IP connection quirk and returns structured results instead of None.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Python 3.10+; macOS, Windows or Linux",
+  "resolve_edition": "unknown",
+  "pricing": "free",
+  "safety_notes": [
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "pip install dvr",
+   "Run the dvr CLI or start its MCP server and register it with your client.",
+   "Open Resolve; dvr auto-connects."
+  ],
+  "repo": "mhadifilms/dvr",
+  "url": "https://github.com/mhadifilms/dvr",
+  "author": "mhadifilms",
+  "stars": 15,
+  "last_updated": "2026-10-01",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "DaVinci Resolve CLI, Python library, and MCP server. Automate editing, color, and rendering with LLM-friendly tools for AI agents (Claude, Cursor), declarative specs, and structured JSON output. No more silent None returns.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "open-fusion-mcp",
+  "name": "open-fusion-mcp",
+  "kind": "MCP server + skills",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Lets an agent design, build, render and check real Fusion node graphs: editable titles, kinetic type, UI animation and multi-scene films.",
+  "setup_difficulty": "hard",
+  "supported_versions": "macOS (Apple Silicon tested), DaVinci Resolve Studio 21.1, Python 3.12",
+  "resolve_edition": "studio",
+  "pricing": "free",
+  "safety_notes": [
+   "Free edition not supported (no external scripting)."
+  ],
+  "setup_steps": [
+   "Set Preferences > System > General > External scripting using = Local.",
+   "python3.12 -m venv .venv and install requirements.",
+   "Register the server and load the craft skills in your agent."
+  ],
+  "repo": "legionsound/open-fusion-mcp",
+  "url": "https://github.com/legionsound/open-fusion-mcp",
+  "author": "legionsound",
+  "stars": 8,
+  "last_updated": "2026-10-02",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server and agent skills for motion design in DaVinci Resolve Fusion: 179 checked operations, a one-call scene builder and a render-and-look loop.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-mcp-works-in-resolve-free",
+  "name": "DaVinci Resolve MCP — Works in Resolve Free",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Claude-driven editing that runs in DaVinci Resolve Free via an in-app bridge, with optional transcription and macOS UI-automation tools.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Python 3.11+; Resolve Free or Studio (not the Mac App Store build); macOS 12+ for UI tools",
+  "resolve_edition": "free",
+  "pricing": "free",
+  "safety_notes": [
+   "Resolve 21.1 moved Python menu scripting to Studio (per samuelgursky/davinci-resolve-mcp and 2sem/davinci-resolve-lite-mcp READMEs), so free-edition bridges that rely on the Scripts menu may not work on 21.1+.",
+   "UI-automation tools control your Mac's interface."
+  ],
+  "setup_steps": [
+   "Create a Python 3.11+ venv and pip install the package.",
+   "Install the bridge script into Resolve.",
+   "Add the server to Claude Desktop's config."
+  ],
+  "repo": "emircbngl/davinci-resolve-mcp-free",
+  "url": "https://github.com/emircbngl/davinci-resolve-mcp-free",
+  "author": "emircbngl",
+  "stars": 7,
+  "last_updated": "2026-10-15",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Claude MCP server that runs inside DaVinci Resolve Free — the no-cost edition that doesn't have the Studio Python scripting API. FCPXML export + Lua console snippets + macOS UI automation.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-lite-mcp",
+  "name": "davinci-resolve-lite-mcp",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Controls the free/Lite edition from Claude by running as a Workspace > Scripts menu server.",
+  "setup_difficulty": "medium",
+  "supported_versions": "macOS; pre-21.1 Lite/free builds or Studio. Unavailable on Resolve Lite 21.1+ (App Store).",
+  "resolve_edition": "free",
+  "pricing": "free",
+  "safety_notes": [
+   "README warns it cannot start on Resolve Lite 21.1+."
+  ],
+  "setup_steps": [
+   "Check your Resolve version first (must be pre-21.1 for free/Lite).",
+   "pip install davinci-resolve-lite-mcp and run davinci-mcp-install.",
+   "Start it from Workspace > Scripts and connect Claude."
+  ],
+  "repo": "2sem/davinci-resolve-lite-mcp",
+  "url": "https://github.com/2sem/davinci-resolve-lite-mcp",
+  "author": "2sem",
+  "stars": 5,
+  "last_updated": "2026-09-16",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server to control DaVinci Resolve free (Lite) edition from Claude — runs as a Workspace>Scripts menu server, zero dependencies",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-fusion-mcp-free-version",
+  "name": "DaVinci Resolve Fusion MCP (free version)",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Controls the Fusion page through a small listener pasted into Fusion's console, bridged to the MCP server over TCP. No Studio license needed.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Resolve Free (Fusion console); version not stated",
+  "resolve_edition": "free",
+  "pricing": "free",
+  "safety_notes": [
+   "execute_fusion_code runs arbitrary Python inside Fusion.",
+   "You paste a one-liner into the Fusion console each session."
+  ],
+  "setup_steps": [
+   "Install the Python MCP server per README.",
+   "In Resolve, open the Fusion console and paste the listener one-liner.",
+   "Connect Claude Code."
+  ],
+  "repo": "SergioCZ28/Resolve-fusion-mcp",
+  "url": "https://github.com/SergioCZ28/Resolve-fusion-mcp",
+  "author": "SergioCZ28",
+  "stars": 5,
+  "last_updated": "2026-04-24",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server for DaVinci Resolve's Fusion page. Works on the free version -- no Studio required.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "vectcutapi-capcut-jianying-api",
+  "name": "VectCutAPI (CapCut/Jianying API)",
+  "kind": "HTTP API + MCP server",
+  "apps": [
+   "capcut"
+  ],
+  "what_it_does": "Editing API and skills that add subtitles, images, picture-in-picture, AI voiceover and filters to CapCut/Jianying drafts; backend for several CapCut MCP servers.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Python 3.10+; Jianying or CapCut International",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "Has a hosted cloud version (vectcut.com); local mode writes to your draft folders."
+  ],
+  "setup_steps": [
+   "Python 3.10+ venv, then pip install -r requirements.txt (and requirements-mcp.txt for MCP).",
+   "Point it at your CapCut/Jianying drafts folder.",
+   "Start the server and connect your agent."
+  ],
+  "repo": "sun-guannan/VectCutAPI",
+  "url": "https://github.com/sun-guannan/VectCutAPI",
+  "author": "sun-guannan",
+  "stars": 2312,
+  "last_updated": "2026-10-16",
+  "license": "Apache-2.0",
+  "archived": false,
+  "github_description": "Open Cut API.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "smartcut-mcp-capcut-talking-head",
+  "name": "SmartCut MCP (CapCut talking-head)",
+  "kind": "MCP server",
+  "apps": [
+   "capcut"
+  ],
+  "what_it_does": "Reads CapCut's auto-captions to remove silences and duplicate takes directly in a CapCut project, ideal for talking-head videos.",
+  "setup_difficulty": "medium",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Modifies the project in place with no backup. Duplicate it in CapCut first.",
+   "Optional OpenAI API key for better duplicate detection."
+  ],
+  "setup_steps": [
+   "Generate subtitles in CapCut (Text > Auto Captions), then close CapCut.",
+   "Set up the Python venv and add the server to Claude.",
+   "Ask: 'Smart cut my <project name>'."
+  ],
+  "repo": "mrbuslov/capcut-ai-editor",
+  "url": "https://github.com/mrbuslov/capcut-ai-editor",
+  "author": "mrbuslov",
+  "stars": 121,
+  "last_updated": "2026-07-01",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "AI Capcut MCP server for automated \"talking head\" video processing. Removes pauses, detects duplicate takes, adds subtitles — and exports to CapCut project.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "cutcli-cookbook",
+  "name": "cutcli cookbook",
+  "kind": "CLI templates",
+  "apps": [
+   "capcut"
+  ],
+  "what_it_does": "Cookbook, JSON templates and prompts for cutcli, a CapCut/Jianying draft CLI, to generate editable drafts from code or an MCP agent.",
+  "setup_difficulty": "easy",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "cutcli uses a cloud API key (saved once per README)."
+  ],
+  "setup_steps": [
+   "Install cutcli per docs.cutcli.com.",
+   "Clone the cookbook and copy an example folder.",
+   "Run it to produce a CapCut draft, then open it in CapCut."
+  ],
+  "repo": "xuliang2024/cutcli-cookbook",
+  "url": "https://github.com/xuliang2024/cutcli-cookbook",
+  "author": "xuliang2024",
+  "stars": 199,
+  "last_updated": "2026-05-26",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Cookbook, JSON templates, AI prompts and docs for cutcli — the CapCut / Jianying (剪映) draft CLI. Generate editable video drafts from code, Cursor, Claude Code or any MCP agent.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "capcut-mcp-jmsldrn",
+  "name": "capcut-mcp (JmsLdrn)",
+  "kind": "MCP server",
+  "apps": [
+   "capcut"
+  ],
+  "what_it_does": "Reads and edits CapCut desktop drafts: add/move/trim/split clips, text, audio and images, set transforms, validate and save, by cloning real templates from an existing draft.",
+  "setup_difficulty": "medium",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Saves atomically with a backup and validation pass, per README."
+  ],
+  "setup_steps": [
+   "Install per README.",
+   "Point it at an existing CapCut draft (it needs one to clone templates from).",
+   "Ask Claude for edits, then reopen the draft in CapCut."
+  ],
+  "repo": "JmsLdrn/capcut-mcp",
+  "url": "https://github.com/JmsLdrn/capcut-mcp",
+  "author": "JmsLdrn",
+  "stars": 10,
+  "last_updated": "2026-08-07",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server that lets Claude read and edit CapCut desktop drafts — add/move/trim/split clips, text, audio; validate & save safely. Free & open source.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "capcut-mcp-server-extended",
+  "name": "CapCut MCP Server — Extended",
+  "kind": "MCP server",
+  "apps": [
+   "capcut"
+  ],
+  "what_it_does": "Fork of atx-guy/capcut-mcp-server adding parametrized typography, animation presets and full talking-head production workflows for Claude Code.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Node.js 18+; CapCut on Windows or Mac; requires VectCutAPI backend",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Unofficial; requires running the VectCutAPI backend too."
+  ],
+  "setup_steps": [
+   "Install and run VectCutAPI.",
+   "pip install -r requirements.txt for this server.",
+   "Add it to claude_desktop_config.json and start a project."
+  ],
+  "repo": "MigueDuque/capcut-mcp-server-extended",
+  "url": "https://github.com/MigueDuque/capcut-mcp-server-extended",
+  "author": "MigueDuque",
+  "stars": 10,
+  "last_updated": "2026-03-17",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "CapCut MCP server for Claude Code with extended tools, presets and parametrized workflows for automated video editing",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "concat",
+  "name": "Concat",
+  "kind": "Open-source editor (MCP + API)",
+  "apps": [
+   "capcut-alternative"
+  ],
+  "what_it_does": "Free, open-source, cross-platform CapCut replacement that can be driven by MCP and an API.",
+  "setup_difficulty": "easy",
+  "supported_versions": "macOS (Intel + Apple silicon), Windows x86_64, Linux, Android",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Builds are unsigned (SmartScreen / Gatekeeper warnings).",
+   "AGPL-3.0 license."
+  ],
+  "setup_steps": [
+   "Download a release for your OS.",
+   "Approve the unsigned-build warning.",
+   "Enable its MCP/API connection and point your agent at it."
+  ],
+  "repo": "jub0t/Concat",
+  "url": "https://github.com/jub0t/Concat",
+  "author": "jub0t",
+  "stars": 9286,
+  "last_updated": "2026-10-19",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "github_description": "The truly free, open-source, local-first, cross-platform CapCut replacement. Scriptable through a JSON-RPC API & MCP.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "openchatcut",
+  "name": "OpenChatCut",
+  "kind": "Open-source editor (MCP)",
+  "apps": [
+   "capcut-alternative"
+  ],
+  "what_it_does": "Local-first conversational AI video editor with a multi-track timeline; Codex, Claude Code or its built-in agent can read, edit and export real projects that stay editable.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Node.js 24.x to build; macOS builds unsigned",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Built-in agent needs a model API key (kept server-side).",
+   "AGPL-3.0 license."
+  ],
+  "setup_steps": [
+   "Download a build or clone and run with Node 24.",
+   "For Claude, connect Claude Code through the local MCP connection.",
+   "Open a project and ask for edits."
+  ],
+  "repo": "0xsline/OpenChatCut",
+  "url": "https://github.com/0xsline/OpenChatCut",
+  "author": "0xsline",
+  "stars": 2521,
+  "last_updated": "2026-10-18",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "github_description": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "pireel-studio",
+  "name": "Pireel Studio",
+  "kind": "Open-source editor (MCP)",
+  "apps": [
+   "capcut-alternative"
+  ],
+  "what_it_does": "Open-source canvas-and-timeline editor drivable by any AI agent over MCP; also has a public agent plugin.",
+  "setup_difficulty": "medium",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "Hosted version at pireel.com; AGPL-3.0 source."
+  ],
+  "setup_steps": [
+   "pnpm install and run locally, or use the hosted app.",
+   "Install the agent plugin: npx skills add pireel/pireel-agent."
+  ],
+  "repo": "pireel/pireel",
+  "url": "https://github.com/pireel/pireel",
+  "author": "pireel",
+  "stars": 1305,
+  "last_updated": "2026-09-18",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "github_description": "The open-source alternative to Capcut、ChatCut. Drivable by any AI agent over MCP.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "cartcut",
+  "name": "CartCut",
+  "kind": "Open-source editor",
+  "apps": [
+   "capcut-alternative"
+  ],
+  "what_it_does": "Layer-based video editor for motion effects that bills itself as built for AI agents.",
+  "setup_difficulty": "easy",
+  "supported_versions": "macOS native builds (Apple Silicon and Intel)",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "May need a permission command for its bin folder on first run."
+  ],
+  "setup_steps": [
+   "Download the .dmg/installer for your platform.",
+   "Follow the README's permission step if prompted."
+  ],
+  "repo": "cartesiancs/cartcut",
+  "url": "https://github.com/cartesiancs/cartcut",
+  "author": "cartesiancs",
+  "stars": 814,
+  "last_updated": "2026-10-19",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Video Editor for AI agents, built on the belief that open source can beat commercial tools",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "fablecut",
+  "name": "FableCut",
+  "kind": "Browser editor (MCP + REST)",
+  "apps": [
+   "capcut-alternative",
+   "ffmpeg"
+  ],
+  "what_it_does": "Zero-dependency browser video editor with a JSON timeline that AI agents drive via MCP or REST, with a live-reloading UI.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Node 18+, Chromium-based browser; ffmpeg optional",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install Node 18+ (and ffmpeg for export).",
+   "Run it per README and open it in Chrome/Edge.",
+   "Point your MCP client at it."
+  ],
+  "repo": "ronak-create/FableCut",
+  "url": "https://github.com/ronak-create/FableCut",
+  "author": "ronak-create",
+  "stars": 734,
+  "last_updated": "2026-10-18",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "weftcut",
+  "name": "WeftCut",
+  "kind": "Open-source editor (MCP)",
+  "apps": [
+   "capcut-alternative"
+  ],
+  "what_it_does": "Desktop NLE your agent drives over MCP while you watch edits land on the timeline; code renders as editable clips.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Pre-1.0; building needs Node 24+, Rust and C++ build tools",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Under active development; no verified macOS installer yet."
+  ],
+  "setup_steps": [
+   "Use a release build if available, or install Node 24+, Rust and build tools.",
+   "Follow docs/setup.md.",
+   "Connect Codex or Claude over MCP."
+  ],
+  "repo": "WeftCut/WeftCut",
+  "url": "https://github.com/WeftCut/WeftCut",
+  "author": "WeftCut",
+  "stars": 240,
+  "last_updated": "2026-10-19",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "ffmpeg-skill",
+  "name": "ffmpeg-skill",
+  "kind": "Agent skill + MCP server",
+  "apps": [
+   "ffmpeg"
+  ],
+  "what_it_does": "42 local FFmpeg tools (captions with karaoke animation, 9:16 fit, silence removal, straighten, etc.) with a machine-readable contract; the agent checks its own output.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Python standard library; ffmpeg",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "No shell strings and no caller-supplied filter graphs, which makes it safer than raw-ffmpeg servers.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install ffmpeg.",
+   "npx ffmpeg-skill (or add the MCP server).",
+   "Ask your agent to caption or reframe a clip."
+  ],
+  "repo": "kajisho5/ffmpeg-skill",
+  "url": "https://github.com/kajisho5/ffmpeg-skill",
+  "author": "kajisho5",
+  "stars": 2000,
+  "last_updated": "2026-10-17",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "ffmpeg-mcp-video-creator",
+  "name": "FFmpeg-MCP (video-creator)",
+  "kind": "MCP server",
+  "apps": [
+   "ffmpeg"
+  ],
+  "what_it_does": "Find local videos, trim, stitch and play them through chat using the ffmpeg command line.",
+  "setup_difficulty": "easy",
+  "supported_versions": "macOS only (ARM64 or x86_64)",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Runs ffmpeg commands on your files."
+  ],
+  "setup_steps": [
+   "Install ffmpeg.",
+   "Install per README and register with your MCP client."
+  ],
+  "repo": "video-creator/ffmpeg-mcp",
+  "url": "https://github.com/video-creator/ffmpeg-mcp",
+  "author": "video-creator",
+  "stars": 153,
+  "last_updated": "2026-05-20",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Using ffmpeg command line to achieve an mcp server, can be very convenient, through the dialogue to achieve the local video search, tailoring, stitching, playback,clip, overlay, concat and other functions",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "ffmpeg-mcp-egoist",
+  "name": "ffmpeg-mcp (egoist)",
+  "kind": "MCP server",
+  "apps": [
+   "ffmpeg"
+  ],
+  "what_it_does": "Small stdio MCP server for common ffmpeg media operations.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Requires ffmpeg installed",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Runs ffmpeg on your files."
+  ],
+  "setup_steps": [
+   "Install ffmpeg.",
+   "Add 'npx -y ffmpeg-mcp' to your MCP client."
+  ],
+  "repo": "egoist/ffmpeg-mcp",
+  "url": "https://github.com/egoist/ffmpeg-mcp",
+  "author": "egoist",
+  "stars": 120,
+  "last_updated": "2025-03-29",
+  "license": "unknown",
+  "archived": false,
+  "github_description": "An MCP server for FFmpeg",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "video-audio-editing-mcp",
+  "name": "Video & Audio Editing MCP",
+  "kind": "MCP server",
+  "apps": [
+   "ffmpeg"
+  ],
+  "what_it_does": "FFmpeg-powered conversion, trimming, overlays, transitions and audio processing, e.g. 'make a 9:16 social version with a text overlay and compress it'.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Python 3.8+; ffmpeg",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Runs ffmpeg on your files."
+  ],
+  "setup_steps": [
+   "Install Python 3.8+ and ffmpeg.",
+   "Install per README (uv recommended).",
+   "Add to claude_desktop_config.json."
+  ],
+  "repo": "misbahsy/video-audio-mcp",
+  "url": "https://github.com/misbahsy/video-audio-mcp",
+  "author": "misbahsy",
+  "stars": 89,
+  "last_updated": "2025-05-24",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "An FFMPEG powered MCP server for basic Video and Audio editing",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "kinocut-formerly-mcp-video",
+  "name": "Kinocut (formerly mcp-video)",
+  "kind": "MCP server + CLI",
+  "apps": [
+   "ffmpeg"
+  ],
+  "what_it_does": "Guardrailed editing MCP: local FFmpeg tools, 'Video Receipts', quality gates and Shorts/Reels repurposing, with 200+ MCP tools.",
+  "setup_difficulty": "easy",
+  "supported_versions": "macOS, Linux, Windows; FFmpeg on PATH",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Includes a 'kino doctor' self-check.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install ffmpeg.",
+   "pip install kinocut.",
+   "Run kino doctor, then connect your MCP client."
+  ],
+  "repo": "KyaniteLabs/kinocut",
+  "url": "https://github.com/KyaniteLabs/kinocut",
+  "author": "KyaniteLabs",
+  "stars": 211,
+  "last_updated": "2026-10-17",
+  "license": "Apache-2.0",
+  "archived": false,
+  "github_description": "Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "hyperframes-heygen",
+  "name": "HyperFrames (HeyGen)",
+  "kind": "Framework + agent skills",
+  "apps": [
+   "ffmpeg",
+   "programmatic-video"
+  ],
+  "what_it_does": "Open-source framework that turns HTML, CSS, media and seekable animations into deterministic MP4s; usable from AI coding agents through skills.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Node.js 22+, FFmpeg",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "You (or the agent) write HTML compositions; rendering is local."
+  ],
+  "setup_steps": [
+   "Install Node 22+ and FFmpeg.",
+   "Follow the Quickstart to create a composition.",
+   "Add the agent skills to Claude Code or Codex."
+  ],
+  "repo": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "author": "heygen-com",
+  "stars": 67226,
+  "last_updated": "2026-10-19",
+  "license": "Apache-2.0",
+  "archived": false,
+  "github_description": "Write HTML. Render video. Built for agents.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "claude-video-vision",
+  "name": "Claude Video Vision",
+  "kind": "Claude Code plugin (MCP)",
+  "apps": [
+   "ffmpeg"
+  ],
+  "what_it_does": "Lets Claude 'watch' a video: extracts frames via ffmpeg and transcribes audio (Gemini, local Whisper or OpenAI) with timestamps.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Node.js 24+; yt-dlp optional",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Gemini or OpenAI backends send audio to that provider and need an API key; local Whisper keeps it on-device."
+  ],
+  "setup_steps": [
+   "Install Node 24+ and ffmpeg.",
+   "Install the plugin; the MCP server auto-installs via npx.",
+   "Set GEMINI_API_KEY or install whisper-cpp.",
+   "Run /watch-video on a file."
+  ],
+  "repo": "jordanrendric/claude-video-vision",
+  "url": "https://github.com/jordanrendric/claude-video-vision",
+  "author": "jordanrendric",
+  "stars": 1385,
+  "last_updated": "2026-10-14",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction and multimodal audio analysis",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "podcli",
+  "name": "podcli",
+  "kind": "CLI + MCP server",
+  "apps": [
+   "ffmpeg",
+   "premiere-pro",
+   "final-cut-pro"
+  ],
+  "what_it_does": "Turns a long podcast episode into vertical clips with face tracking and burned-in captions; can also hand multicam edits to Premiere or Final Cut as a timeline.",
+  "setup_difficulty": "easy",
+  "supported_versions": "macOS (Apple Silicon), Linux, Windows x64",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "AGPL-3.0 license.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install per README (one-line installer).",
+   "podcli process episode.mp4",
+   "Or connect the MCP server to your agent."
+  ],
+  "repo": "nmbrthirteen/podcli",
+  "url": "https://github.com/nmbrthirteen/podcli",
+  "author": "nmbrthirteen",
+  "stars": 78,
+  "last_updated": "2026-10-17",
+  "license": "AGPL-3.0",
+  "archived": false,
+  "github_description": "Open-source AI podcast clipper. Generate vertical clips with face tracking and burned-in captions. CLI, MCP server, web app.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "vibeframe",
+  "name": "VibeFrame",
+  "kind": "CLI + MCP server",
+  "apps": [
+   "ai-video-generation",
+   "ffmpeg"
+  ],
+  "what_it_does": "Turns a brief into a plan, generates assets with Seedance, Runway, Kling or Gemini on your own keys, and renders an MP4 under a hard spending cap.",
+  "setup_difficulty": "medium",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Uses your paid provider API keys (OpenAI, fal, etc.); --max-cost blocks runs over budget."
+  ],
+  "setup_steps": [
+   "Install the CLI per README.",
+   "Add provider keys (e.g. OPENAI_API_KEY, FAL_API_KEY).",
+   "Run vibe build with --max-cost set."
+  ],
+  "repo": "vericontext/vibeframe",
+  "url": "https://github.com/vericontext/vibeframe",
+  "author": "vericontext",
+  "stars": 180,
+  "last_updated": "2026-10-16",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Frontier AI video generation for coding agents - Seedance, Runway, Veo, Kling on your own keys, behind a hard cost cap. CLI + MCP.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "remotion-agent-skills-official",
+  "name": "Remotion Agent Skills (official)",
+  "kind": "Agent skills",
+  "apps": [
+   "programmatic-video"
+  ],
+  "what_it_does": "Official best-practice skills that let Claude Code, Codex or Cursor write and preview Remotion (React) video projects.",
+  "setup_difficulty": "easy",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Remotion itself has its own license terms for companies; check remotion.dev/license."
+  ],
+  "setup_steps": [
+   "npx skills add remotion-dev/skills",
+   "Create a Remotion project and ask your agent to build a composition.",
+   "Use /remotion-studio to preview."
+  ],
+  "repo": "remotion-dev/skills",
+  "url": "https://github.com/remotion-dev/skills",
+  "author": "remotion-dev",
+  "stars": 5359,
+  "last_updated": "2026-10-16",
+  "license": "unknown",
+  "archived": false,
+  "github_description": "Agent Skills",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "splicekit",
+  "name": "SpliceKit",
+  "kind": "FCP plugin framework + MCP",
+  "apps": [
+   "final-cut-pro"
+  ],
+  "what_it_does": "Adds a command palette, an MCP server and a plugin framework to Final Cut Pro, including new panels and a JSON-RPC runtime.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Final Cut Pro (version per release notes); Python venv for MCP",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Injects into Final Cut Pro's runtime. Back up libraries."
+  ],
+  "setup_steps": [
+   "Install the latest release.",
+   "Create the MCP virtualenv at ~/.venvs/splicekit-mcp per README.",
+   "Connect your MCP client."
+  ],
+  "repo": "elliotttate/SpliceKit",
+  "url": "https://github.com/elliotttate/SpliceKit",
+  "author": "elliotttate",
+  "stars": 175,
+  "last_updated": "2026-08-29",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Final Cut Pro, unlocked. A Command Palette, MCP server, and an open plugin framework to do almost anything.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "fcpxml-mcp",
+  "name": "FCPXML MCP",
+  "kind": "MCP server",
+  "apps": [
+   "final-cut-pro"
+  ],
+  "what_it_does": "Lets Claude read, edit and generate Final Cut Pro timelines via FCPXML (cut detection, markers, roles), with an optional macOS Live Mode.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Final Cut Pro 12.2-12.4 tested per README; Python",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "README cites 182 adversarial-input security tests and sandboxed writes.",
+   "Many 0-star copycat repos reuse this description. Install only from DareDev256/fcp-mcp-server or PyPI."
+  ],
+  "setup_steps": [
+   "pip install fcp-mcp-server.",
+   "Add it to your MCP client.",
+   "Export/import FCPXML, or enable Live Mode and approve the Automation prompt."
+  ],
+  "repo": "DareDev256/fcp-mcp-server",
+  "url": "https://github.com/DareDev256/fcp-mcp-server",
+  "author": "DareDev256",
+  "stars": 127,
+  "last_updated": "2026-10-09",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "MCP server for Final Cut Pro XML. Lets Claude read, edit and generate real timelines: cut detection, markers, roles, transcript-based editing. Published on PyPI as fcp-mcp-server.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "fcp-mcp-dreliq9",
+  "name": "fcp-mcp (dreliq9)",
+  "kind": "MCP server",
+  "apps": [
+   "final-cut-pro"
+  ],
+  "what_it_does": "Inspects, generates and transactionally edits FCPXML, then optionally hands verified files to Final Cut Pro; the default profile never mutates live projects.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Python 3.10+; macOS 15.6+ with Final Cut Pro",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Human-approved by default; no direct live mutation in the default profile."
+  ],
+  "setup_steps": [
+   "Install Python 3.10+ and the package.",
+   "Run fcp-mcp doctor.",
+   "Add to Claude Desktop config."
+  ],
+  "repo": "dreliq9/fcp-mcp",
+  "url": "https://github.com/dreliq9/fcp-mcp",
+  "author": "dreliq9",
+  "stars": 10,
+  "last_updated": "2026-10-12",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "The most capable Final Cut Pro MCP server — 88 tools: FCPXML engine + live FCP control + media analysis + parametric puppets",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "mcp-for-blender-formerly-blender-mcp",
+  "name": "MCP for Blender (formerly blender-mcp)",
+  "kind": "MCP server + addon",
+  "apps": [
+   "blender"
+  ],
+  "what_it_does": "Connects Blender to any LLM for prompt-assisted 3D modeling, scene creation and manipulation via a Blender addon socket server.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Requires uv (official installer)",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "Can execute Python in Blender; see README 'Limitations & Security Considerations'.",
+   "Optional premium AI 3D-model generation."
+  ],
+  "setup_steps": [
+   "Install uv with the official installer.",
+   "Install the Blender addon (addon.py).",
+   "Add mcp-for-blender to your AI app, fully restart it, open Blender."
+  ],
+  "repo": "ahujasid/mcp-for-blender",
+  "url": "https://github.com/ahujasid/mcp-for-blender",
+  "author": "ahujasid",
+  "stars": 31640,
+  "last_updated": "2026-10-18",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "n8n-viral-clips-gemini-ffmpeg",
+  "name": "n8n: Viral clips from YouTube with Gemini + FFmpeg",
+  "kind": "n8n workflow",
+  "apps": [
+   "n8n",
+   "ffmpeg"
+  ],
+  "what_it_does": "Downloads a YouTube video with yt-dlp, has Gemini score transcript moments for virality, then FFmpeg cuts the top 10 into 9:16 clips with burned-in subtitles.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Self-hosted n8n only (not n8n Cloud)",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Needs shell access on the n8n host (FFmpeg, yt-dlp).",
+   "Google Gemini API key and Gmail OAuth credentials."
+  ],
+  "setup_steps": [
+   "Self-host n8n; install ffmpeg and yt-dlp on the host.",
+   "Create /data/clips with write permission.",
+   "Import the workflow JSON and create the editing subworkflow.",
+   "Add Gemini and Gmail credentials, then test on a 5-10 minute video."
+  ],
+  "repo": null,
+  "url": "https://n8n.io/workflows/11584-extract-viral-worthy-clips-from-youtube-videos-with-gemini-ai-and-ffmpeg-editing/",
+  "author": "Habeeb Mohammed",
+  "stars": null,
+  "last_updated": "~8 months ago (per n8n page)",
+  "license": "n8n template",
+  "archived": false,
+  "github_description": "",
+  "source": "Official page: https://n8n.io/workflows/11584-extract-viral-worthy-clips-from-youtube-videos-with-gemini-ai-and-ffmpeg-editing/",
+  "verified_on": "2026-10-17"
+ },
+ {
+  "slug": "videobgremover-n8n-templates-official",
+  "name": "VideoBGRemover n8n templates (official)",
+  "kind": "n8n workflows",
+  "apps": [
+   "n8n"
+  ],
+  "what_it_does": "Six importable n8n workflows for video background removal, compositing, AI UGC ads, AI background change and a Veo 3 + Lottie animation pipeline.",
+  "setup_difficulty": "medium",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "Needs a VideoBGRemover API key (paid service) plus 1-2 other keys depending on template (e.g. Gemini)."
+  ],
+  "setup_steps": [
+   "In n8n: Workflows > Import from URL with a template's raw JSON link.",
+   "Add VIDEOBGREMOVER_KEY under Settings > Variables.",
+   "Connect Google Drive and test with sample videos."
+  ],
+  "repo": "videobgremover/videobgremover-n8n-templates",
+  "url": "https://github.com/videobgremover/videobgremover-n8n-templates",
+  "author": "videobgremover",
+  "stars": 3,
+  "last_updated": "2025-11-20",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "Official n8n workflow templates for automating video background removal and composition using VideoBGRemover API.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "zvid-n8n-workflows",
+  "name": "Zvid n8n video workflows",
+  "kind": "n8n workflows",
+  "apps": [
+   "n8n"
+  ],
+  "what_it_does": "Ready-made n8n automations that render videos with Zvid: bulk personalized videos from Sheets/CSV, Shopify product videos, and an AI agent that drafts and renders videos.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Verified Zvid n8n integration",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "Renders use Zvid credits (paid service)."
+  ],
+  "setup_steps": [
+   "Copy a workflow's JSON from zvid.io and paste into n8n.",
+   "Add your Zvid credentials.",
+   "Run on a small batch first."
+  ],
+  "repo": null,
+  "url": "https://zvid.io/n8n/workflows",
+  "author": "unknown",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "unknown",
+  "archived": false,
+  "github_description": "",
+  "source": "Official page: https://zvid.io/n8n/workflows",
+  "verified_on": "2026-10-17"
+ },
+ {
+  "slug": "jumper-mcp",
+  "name": "Jumper (MCP for footage search)",
+  "kind": "Commercial app (local MCP)",
+  "apps": [
+   "premiere-pro",
+   "davinci-resolve",
+   "final-cut-pro"
+  ],
+  "what_it_does": "Local footage analysis app whose MCP server lets Claude or Codex run visual, transcript and people search, pull selects and build sequences for Premiere, Resolve, Avid and Final Cut.",
+  "setup_difficulty": "easy",
+  "supported_versions": "macOS and Windows; Final Cut is export-only (no live round trip)",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "Footage analyzed locally; agent only receives metadata (per vendor).",
+   "Agentic editing requires Jumper Pro."
+  ],
+  "setup_steps": [
+   "Install Jumper and analyze your footage.",
+   "Settings > AI Agents > Install for Claude Desktop, Claude Code or Codex.",
+   "Ask your agent 'can you use Jumper?' to verify."
+  ],
+  "repo": null,
+  "url": "https://getjumper.io/ai-agents",
+  "author": "unknown",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "proprietary",
+  "archived": false,
+  "github_description": "",
+  "source": "Official page: https://getjumper.io/ai-agents",
+  "verified_on": "2026-10-17"
+ },
+ {
+  "slug": "editassist-mcp",
+  "name": "EditAssist (MCP)",
+  "kind": "Commercial app (local MCP)",
+  "apps": [
+   "davinci-resolve",
+   "premiere-pro",
+   "after-effects",
+   "final-cut-pro"
+  ],
+  "what_it_does": "Local toolkit that ingests, transcribes and semantically searches footage, assembles rough cuts, drives your NLE and renders, with Claude Code orchestrating over MCP.",
+  "setup_difficulty": "easy",
+  "supported_versions": "unknown",
+  "resolve_edition": null,
+  "pricing": "unknown",
+  "safety_notes": [
+   "Vendor says footage stays local.",
+   "Pricing not stated on the page we checked."
+  ],
+  "setup_steps": [
+   "Install EditAssist.",
+   "Add its MCP server to Claude Code.",
+   "Give a batch brief, e.g. 'inventory this folder of takes and build a rough cut'."
+  ],
+  "repo": null,
+  "url": "https://editassist.dev/mcp/claude-code",
+  "author": "unknown",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "proprietary",
+  "archived": false,
+  "github_description": "",
+  "source": "Official page: https://editassist.dev/mcp/claude-code",
+  "verified_on": "2026-10-17"
+ },
+ {
+  "slug": "resolve-mcp-server-guycochran",
+  "name": "Resolve MCP Server (guycochran)",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Lets an AI assistant read and edit a DaVinci Resolve 21 timeline: find clips and moments, replace B-roll, transform clips, add captions and transcripts, tighten silences and handle multi-track podcast or interview edits. README lists 77 tools.",
+  "setup_difficulty": "medium",
+  "supported_versions": "DaVinci Resolve Studio 21; 64-bit Python 3.10+; live tested on Windows and macOS per README",
+  "resolve_edition": "studio",
+  "pricing": "free",
+  "safety_notes": [
+   "Needs Resolve Studio with Preferences > System > General > External scripting set to Local. The README says it does not promise full functionality on the free edition.",
+   "Optional cloud vision tools send frames to Moondream and need its API key; ffmpeg is only needed for silence tightening.",
+   "Remote HTTP mode needs a bearer token of 32+ characters. Keep it on localhost unless you put it behind your own HTTPS gateway.",
+   "Some less common Resolve AI features are only unit tested or partly exercised (see the README's validation notes)."
+  ],
+  "setup_steps": [
+   "Install DaVinci Resolve Studio 21 and set External scripting to Local in Preferences > System > General.",
+   "Install 64-bit Python 3.10 or newer.",
+   "Clone the repo, create a virtual environment and run pip install -e . as the README shows.",
+   "Run resolve-mcp --doctor to check that it can see Resolve.",
+   "Add the server to your MCP client config (Claude Desktop, Cursor, etc.) using the full path to the venv's Python and the args -m resolve_mcp.",
+   "Open a project and ask your assistant what's in the timeline."
+  ],
+  "repo": "guycochran/resolve-mcp-server",
+  "url": "https://github.com/guycochran/resolve-mcp-server",
+  "author": "guycochran",
+  "stars": 13,
+  "last_updated": "2026-09-16",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "DaVinci Resolve MCP Server — 53 tools for AI-powered remote video editing via Claude",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "davinci-resolve-mcp-tooflex",
+  "name": "DaVinci Resolve MCP Server (Tooflex)",
+  "kind": "MCP server",
+  "apps": [
+   "davinci-resolve"
+  ],
+  "what_it_does": "Local MCP server with 32 tools and 6 read-only resources for Resolve projects, timelines, media, Fusion, color, audio, playback and rendering. Example asks include creating a project, importing clips into a new timeline, adding markers and saving a grade as a still.",
+  "setup_difficulty": "medium",
+  "supported_versions": "DaVinci Resolve Studio 18 or newer; 64-bit CPython 3.10 or 3.11 (3.12 breaks Resolve's scripting module); Windows, macOS, Linux",
+  "resolve_edition": "studio",
+  "pricing": "free",
+  "safety_notes": [
+   "The free edition of Resolve does not expose the external scripting connection, so the server stays disconnected there.",
+   "On Windows use a regular python.org Python and the run_server.ps1 launcher; the README warns uv managed Python builds can crash Resolve's fusionscript.dll.",
+   "No license file was found on GitHub, so reuse terms are unknown.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Install Resolve Studio 18+ and set Preferences > System > General > External scripting using to Local.",
+   "Install 64-bit Python 3.10 or 3.11.",
+   "Clone the repo, create a virtual environment and run pip install -e . as the README shows.",
+   "Start it with run_server.ps1 on Windows or the davinci-resolve-mcp command on macOS.",
+   "Add it to Claude Desktop or another MCP client and ask it to add a marker to test."
+  ],
+  "repo": "Tooflex/davinci-resolve-mcp",
+  "url": "https://github.com/Tooflex/davinci-resolve-mcp",
+  "author": "Tooflex",
+  "stars": 20,
+  "last_updated": "2026-07-25",
+  "license": "unknown",
+  "archived": false,
+  "github_description": "",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "auto-cut-premiere-rafcopy",
+  "name": "Auto Cut for Premiere Pro",
+  "kind": "Premiere panel (CEP)",
+  "apps": [
+   "premiere-pro"
+  ],
+  "what_it_does": "A Premiere Pro panel that finds silences with ffmpeg, shows you a preview of every cut, then removes them and closes the gaps on all unlocked tracks at the same points so B-roll, screen recordings and music stay in sync. Presets for talking head, interview, screencast and aggressive.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Premiere Pro 22.0 or newer (tested against 2026); installer is macOS only, panel itself is cross platform",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Duplicate your sequence first. Cuts are undoable, but the README recommends a spare sequence.",
+   "Locked tracks are not cut, so unlock everything before running or your edit will drift out of sync.",
+   "Uses Premiere's undocumented QE DOM, which has changed between versions. Run the built-in diagnostics if a cut fails.",
+   "No server, API keys or accounts; needs ffmpeg installed."
+  ],
+  "setup_steps": [
+   "Install ffmpeg (brew install ffmpeg on a Mac).",
+   "Download or clone the repo and run ./install.sh from its folder.",
+   "Fully quit and reopen Premiere, then open Window > Extensions (Legacy) > Auto Cut (Window > Extensions on 2024 and earlier).",
+   "Duplicate your sequence, pick a preset and click Measure from audio.",
+   "Click Analyze, check the list of cuts, then click Apply cuts."
+  ],
+  "repo": "rafcopy/auto-cut-agent",
+  "url": "https://github.com/rafcopy/auto-cut-agent",
+  "author": "rafcopy",
+  "stars": 44,
+  "last_updated": "2026-08-06",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "AI editing agent for Adobe Premiere Pro: silence removal, repeated-take dedup (LLM), and minimal Hinglish captions. UXP panel + local Node server.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "firered-openstoryline",
+  "name": "FireRed OpenStoryline",
+  "kind": "Open-source editor (MCP)",
+  "apps": [
+   "capcut-alternative"
+  ],
+  "what_it_does": "Open-source AI video editing agent you talk to: it finds and organizes clips, writes a script and narration, suggests music, voiceover and fonts, and lets you cut, swap and restyle clips by chat. Includes a speech rough cut skill that removes filler words and repeated sentences, and lets you save an edit style as a reusable skill. Runs as an MCP server with a CLI or web chat.",
+  "setup_difficulty": "hard",
+  "supported_versions": "Python 3.11 recommended; macOS, Linux and Windows; Docker image available",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "You must add API keys to config.toml before the first run (see the project's API key doc).",
+   "The AI transition feature calls third-party video generation services and the README warns the cost is relatively high.",
+   "It can search online and download images and clips for you, so check the rights before you publish."
+  ],
+  "setup_steps": [
+   "Clone the repo and create a Python 3.11 environment (the README suggests Conda/Miniforge).",
+   "Run sh build_env.sh on macOS or Linux, or follow the manual download steps on Windows. Docker is an alternative.",
+   "Add your API keys to config.toml.",
+   "Start the MCP server with PYTHONPATH=src python -m open_storyline.mcp.server.",
+   "Open the chat with python cli.py, or the web interface with uvicorn, and describe the video you want."
+  ],
+  "repo": "FireRedTeam/FireRed-OpenStoryline",
+  "url": "https://github.com/FireRedTeam/FireRed-OpenStoryline",
+  "author": "FireRedTeam",
+  "stars": 3536,
+  "last_updated": "2026-07-31",
+  "license": "Apache-2.0",
+  "archived": false,
+  "github_description": "FireRed-OpenStoryline is an AI video editing agent that transforms manual editing into intention-driven directing through natural language interaction, LLM-powered planning, and precise tool orchestration. It facilitates transparent, human-in-the-loop creation with reusable Style Skills for consistent, professional storytelling.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "motion-graphics-skills-charlie947",
+  "name": "Motion Graphics Skill Pack",
+  "kind": "Agent skills",
+  "apps": [
+   "programmatic-video"
+  ],
+  "what_it_does": "A pack of Claude Code skills (15 per the README) for launch videos, animated charts and reels where Claude writes the animation as code, draws every frame and renders an MP4. No After Effects or video generator involved. Starts with a brand intake skill.",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude Code; also installable in Claude Desktop (one skill at a time) and Codex",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Renders on your own machine; the agent writes and runs code in your project folder."
+  ],
+  "setup_steps": [
+   "Run npx skills add charlie947/motion-graphics-skills (or copy the skills folders into ~/.claude/skills).",
+   "Open Claude Code.",
+   "Run the brand-intake skill first, then ask for the video you want."
+  ],
+  "repo": "charlie947/motion-graphics-skills",
+  "url": "https://github.com/charlie947/motion-graphics-skills",
+  "author": "charlie947",
+  "stars": 340,
+  "last_updated": "2026-10-11",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "claude-motion-design-howseen",
+  "name": "claude-motion-design",
+  "kind": "Agent skill",
+  "apps": [
+   "programmatic-video",
+   "ffmpeg"
+  ],
+  "what_it_does": "A Claude Code skill that makes motion design videos in code with HTML, Playwright and ffmpeg: frames are rendered one by one with motion blur, cut to the beat of the music, with sound effects placed on their peaks. Includes a remake mode for frame-locked copies of a reference launch video.",
+  "setup_difficulty": "medium",
+  "supported_versions": "Claude Code; Python with Playwright, Chromium and ffmpeg",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "Downloads free music, sound effects and stock from sources like Mixkit, Pexels and Unsplash; each keeps its own license.",
+   "Runs locally; no API key needed for core features."
+  ],
+  "setup_steps": [
+   "Copy skill/motion-design into ~/.claude/skills.",
+   "Install the Python deps: pip install playwright imageio-ffmpeg numpy pillow, then python -m playwright install chromium.",
+   "In Claude Code, ask for a video or type /motion-design."
+  ],
+  "repo": "howseen-ai/claude-motion-design",
+  "url": "https://github.com/howseen-ai/claude-motion-design",
+  "author": "howseen-ai",
+  "stars": 586,
+  "last_updated": "2026-10-04",
+  "license": "MIT",
+  "archived": false,
+  "github_description": "A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license.",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "remotion-mcp-app",
+  "name": "Remotion MCP App",
+  "kind": "MCP App (hosted)",
+  "apps": [
+   "programmatic-video"
+  ],
+  "what_it_does": "An MCP server with a built-in Remotion player: the model writes React/Remotion code, the server compiles it, and the video plays right inside ChatGPT or Claude. You can keep asking for edits and the player updates in place.",
+  "setup_difficulty": "easy",
+  "supported_versions": "ChatGPT Pro, Team, Enterprise or Edu (Developer Mode), or Claude Pro, Max, Team or Enterprise (custom connectors)",
+  "resolve_edition": null,
+  "pricing": "free",
+  "safety_notes": [
+   "The quick start uses a hosted instance run by mcp-use, so your prompts and code go through their server. You can self-host from the repo instead.",
+   "Remotion itself has its own license terms for companies; check remotion.dev/license."
+  ],
+  "setup_steps": [
+   "In Claude go to Settings > Connectors > Add custom connector (or in ChatGPT turn on Developer Mode and create a connector).",
+   "Paste the hosted MCP URL from the README and save.",
+   "In a new chat, pick the Remotion connector and describe the video you want."
+  ],
+  "repo": "mcp-use/remotion-mcp-app",
+  "url": "https://github.com/mcp-use/remotion-mcp-app",
+  "author": "mcp-use",
+  "stars": 58,
+  "last_updated": "2026-10-09",
+  "license": "custom / see repo",
+  "archived": false,
+  "github_description": "MCP App for creating animated Remotion video compositions with a live interactive player and editing layer",
+  "source": "GitHub API (repository metadata) + project README",
+  "verified_on": "2026-10-19"
+ },
+ {
+  "slug": "opusclip-mcp",
+  "name": "OpusClip MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp"
+  ],
+  "what_it_does": "OpusClip's own hosted MCP server. Your agent sends a long video or link and gets back short clips with captions and vertical reframing, and can also pull transcripts, make thumbnails and social copy, and schedule posts",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude Code, Codex, Cursor, Cline, ChatGPT and other remote MCP clients. stdio clients can use the npx @opusclip/mcp launcher",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "On this endpoint the posting, scheduling, unscheduling and project sharing tools act right away. The Claude.ai connector version asks you to confirm those in OpusClip instead",
+   "Tool calls use your OpusClip plan and its API usage cap"
+  ],
+  "setup_steps": [
+   "Run claude mcp add --transport http opusclip https://mcp.opus.pro/mcp in your terminal",
+   "Start Claude Code, type /mcp, pick opusclip and sign in to your OpusClip account",
+   "Ask it to clip a video, for example a YouTube link, and check the clips in OpusClip"
+  ],
+  "repo": null,
+  "url": "https://help.opus.pro/api-reference/agent-setup",
+  "author": "OpusClip",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://help.opus.pro/api-reference/agent-setup and MCP Registry listing io.github.opus-pro/opusclip (github.com/mcp/opus-pro/opusclip)",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://mcp.opus.pro/mcp",
+  "mcp_auth": "OAuth sign in, no API key",
+  "mcp_plan": "Any account can sign in and see the tools. Calling them needs Pro (API in beta), Max or Business",
+  "official": true
+ },
+ {
+  "slug": "submagic-mcp",
+  "name": "Submagic MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp"
+  ],
+  "what_it_does": "Submagic's own hosted MCP server. Your agent can create caption projects from a video link, make Magic Clips from YouTube videos, add music, export, and publish or schedule to social accounts",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude Code, Claude Desktop (through mcp-remote, Node.js 20.18 or later), Cursor, Windsurf and other remote MCP clients",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "Keep the API key in your MCP config or an environment variable, never in a prompt or a shared file",
+   "It can publish to TikTok, Instagram and other connected accounts, so read the plan before you say go",
+   "MCP calls spend the same credits as the API"
+  ],
+  "setup_steps": [
+   "Create an API key in Submagic under account settings, API tab",
+   "Run claude mcp add --transport http submagic https://api.submagic.co/mcp --header \"Authorization: Bearer $SUBMAGIC_API_KEY\"",
+   "Ask it to caption a video from a link, then check the project in Submagic"
+  ],
+  "repo": null,
+  "url": "https://docs.submagic.co/mcp-server",
+  "author": "Submagic",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://docs.submagic.co/mcp-server and the Submagic changelog post \"Submagic MCP Server is live\"",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://api.submagic.co/mcp",
+  "mcp_auth": "Submagic API key sent as a Bearer token. Claude also has a Submagic connector with sign in",
+  "mcp_plan": "Uses the same credits and rate limits as the Submagic API. On the Submagic pricing page, API and Integrations is listed on some paid plans only",
+  "official": true
+ },
+ {
+  "slug": "descript-mcp",
+  "name": "Descript MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp"
+  ],
+  "what_it_does": "Descript's own hosted MCP server. Your agent can import media, run Underlord edits like Studio Sound and filler word removal, manage projects and publish, all in the Descript Drive you sign in to",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude, ChatGPT and Cursor through official connectors. Claude Code through the descriptinc/descript-mcp plugin or one command. Any remote MCP client with OAuth",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "It works in whichever Descript Drive you sign in to, so pick a test Drive or folder first",
+   "Imports and AI edits spend media minutes and AI credits. When they run out, requests fail",
+   "Descript says to connect it only once. Two Descript servers side by side cause conflicting sessions"
+  ],
+  "setup_steps": [
+   "In Claude Code run /plugin marketplace add descriptinc/descript-mcp and then /plugin install descript@descript, or add only the server with claude mcp add --transport http descript https://api.descript.com/v2/mcp",
+   "Sign in to Descript when asked and pick the Drive the agent can use",
+   "Ask it to import a file and transcribe it, then open the project in Descript"
+  ],
+  "repo": null,
+  "url": "https://help.descript.com/api-and-mcp/mcp-custom",
+  "author": "Descript",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://help.descript.com/api-and-mcp/mcp-custom and github.com/descriptinc/descript-mcp and the Claude connector directory",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://api.descript.com/v2/mcp",
+  "mcp_auth": "OAuth sign in, no API token",
+  "mcp_plan": "unknown. Imports use your media minutes and Underlord edits use AI credits from your Descript plan",
+  "official": true
+ },
+ {
+  "slug": "riverside-mcp",
+  "name": "Riverside MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp"
+  ],
+  "what_it_does": "Riverside's own hosted MCP server. Your agent can search transcripts across your recordings, cut edits and clips, add captions, lower thirds and branding, export, and publish or schedule posts",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude, ChatGPT and Cursor with one click from Riverside settings. Claude Code, Codex and other remote MCP clients by URL",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "It can export and publish to your connected social accounts, so ask for the plan first",
+   "On personal ChatGPT plans it only does read only tasks",
+   "You still record in Riverside. The MCP works on what is already in your account"
+  ],
+  "setup_steps": [
+   "Run claude mcp add --transport http --scope user riverside https://mcp.riverside.com/mcp",
+   "Open Claude Code, run /mcp and sign in to Riverside",
+   "Ask it to find a moment in your last recording and cut a clip"
+  ],
+  "repo": null,
+  "url": "https://support.riverside.com/hc/en-us/articles/37803607978141-Connect-to-Riverside-MCP",
+  "author": "Riverside",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://support.riverside.com/hc/en-us/articles/37803607978141-Connect-to-Riverside-MCP and riverside.com/mcp",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://mcp.riverside.com/mcp",
+  "mcp_auth": "OAuth sign in",
+  "mcp_plan": "Grow, Webinar and Business plans. Account owners, admins, directors and editors can connect it",
+  "official": true
+ },
+ {
+  "slug": "reap-mcp",
+  "name": "Reap MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp"
+  ],
+  "what_it_does": "Reap's own hosted MCP server with 29 tools. Your agent can upload a video, make AI clips, add captions, reframe, dub, transcribe and publish or schedule posts in the Reap workspace you pick",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude Code, Codex, Cursor, VS Code with GitHub Copilot, Gemini CLI and other remote MCP clients",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "The agent only sees the one workspace you choose, and you can revoke it from your Reap dashboard",
+   "publish_clip posts right away, so read the plan before you say go"
+  ],
+  "setup_steps": [
+   "Run claude mcp add --transport http --scope user reap \"https://mcp.reap.video/mcp\"",
+   "Run /mcp in Claude Code, sign in to Reap and choose the workspace the agent may use",
+   "Ask it which Reap tools it has, then try one clip"
+  ],
+  "repo": null,
+  "url": "https://docs.reap.video/api-reference/mcp",
+  "author": "Reap",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://docs.reap.video/api-reference/mcp and reap.video/mcp",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://mcp.reap.video/mcp",
+  "mcp_auth": "OAuth sign in, no API key",
+  "mcp_plan": "Every Reap plan. The Free plan includes one MCP connection",
+  "official": true
+ },
+ {
+  "slug": "shotstack-mcp",
+  "name": "Shotstack MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp",
+   "programmatic-video"
+  ],
+  "what_it_does": "Shotstack's own hosted MCP server. Your agent writes Shotstack Edit JSON and renders it in the cloud, manages templates, shows an inline Studio preview in chat, and can generate image, video or audio assets",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude, Claude Code, ChatGPT (developer mode), Cursor, VS Code, Codex, Gemini CLI, Windsurf, Zed, JetBrains, Goose and Raycast",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "render_video and generate_asset spend credits. Ask it to quote a generation first",
+   "Studio share links carry your API key and do not expire, so share them with care"
+  ],
+  "setup_steps": [
+   "Run claude mcp add --transport http shotstack https://mcp.shotstack.io",
+   "Sign in to Shotstack when asked, or pass your API key as an x-api-key header",
+   "Ask for a short video and preview it in Studio before you render"
+  ],
+  "repo": null,
+  "url": "https://shotstack.io/docs/guide/agents/mcp-server/",
+  "author": "Shotstack",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://shotstack.io/docs/guide/agents/mcp-server/ and shotstack.io pricing",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://mcp.shotstack.io/",
+  "mcp_auth": "OAuth sign in, or an x-api-key header for headless use",
+  "mcp_plan": "Uses Shotstack credits. New accounts get 10 trial credits for 30 days, then paid credits or a plan",
+  "official": true
+ },
+ {
+  "slug": "creatomate-mcp",
+  "name": "Creatomate MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp",
+   "programmatic-video"
+  ],
+  "what_it_does": "Creatomate's own hosted MCP server. Your agent can browse, draft and edit templates in one Creatomate project and start and check renders",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude, Claude Code, ChatGPT (developer mode), Codex, Cursor, VS Code and other Streamable HTTP clients",
+  "resolve_edition": null,
+  "pricing": "paid",
+  "safety_notes": [
+   "It can start renders that spend credits without you typing a command. Ask for a dry run or half scale while you test",
+   "It can delete templates",
+   "Removing the connector in Claude or ChatGPT does not cut access. Disconnect it in Creatomate under Account Settings, Connections"
+  ],
+  "setup_steps": [
+   "Run claude mcp add creatomate --transport http https://api.creatomate.com/mcp",
+   "Sign in and pick the Creatomate project to connect",
+   "Ask it to list your templates, then request a dry run before a real render"
+  ],
+  "repo": null,
+  "url": "https://creatomate.com/docs/fundamentals/getting-started/mcp-integration",
+  "author": "Creatomate",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://creatomate.com/docs/fundamentals/getting-started/mcp-integration and creatomate.com pricing",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://api.creatomate.com/mcp",
+  "mcp_auth": "OAuth sign in, or the project API key as a Bearer token for headless use",
+  "mcp_plan": "Renders spend credits from your plan. There is a one time free trial",
+  "official": true
+ },
+ {
+  "slug": "invideo-mcp",
+  "name": "invideo MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp"
+  ],
+  "what_it_does": "invideo's own hosted MCP server. Your agent opens an invideo project, brings in media, edits the timeline and exports, and you watch each edit land in the invideo Editor",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude, ChatGPT (official plugin), Claude Code, Codex, Cursor, VS Code and other remote MCP clients",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "AI generation spends invideo credits",
+   "Old guides use mcp.invideo.io/sse, which is retired. Use the /mcp address"
+  ],
+  "setup_steps": [
+   "Run claude mcp add --transport http --scope user invideo https://mcp.invideo.io/mcp",
+   "Restart Claude Code, run /mcp, pick invideo and choose Authenticate",
+   "Ask it to open your latest project and make a short teaser"
+  ],
+  "repo": null,
+  "url": "https://help.invideo.io/en/articles/11316042-connect-your-ai-agent-to-invideo-mcp-server",
+  "author": "invideo",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://help.invideo.io/en/articles/11316042-connect-your-ai-agent-to-invideo-mcp-server and invideo.io/agents.md",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://mcp.invideo.io/mcp",
+  "mcp_auth": "OAuth sign in, no API key. Device sign in for agents without a browser",
+  "mcp_plan": "Manual editing in the invideo Editor is free. AI generation uses credits on your invideo plan",
+  "official": true
+ },
+ {
+  "slug": "vizard-mcp",
+  "name": "Vizard Agent MCP (official)",
+  "kind": "Hosted MCP server (official)",
+  "apps": [
+   "official-mcp"
+  ],
+  "what_it_does": "Vizard's own hosted MCP server. You describe the video you want and Vizard Agent makes it from your links or files, then hands back the finished video and project",
+  "setup_difficulty": "easy",
+  "supported_versions": "Claude, Claude Desktop, Claude Code, Codex and OpenCode",
+  "resolve_edition": null,
+  "pricing": "freemium",
+  "safety_notes": [
+   "Projects spend credits in your Vizard account. An assistant can start up to 10 new projects an hour",
+   "Payments never happen in the chat. To buy credits it gives you a link to the Vizard site",
+   "Vizard only receives what your agent sends it, not the rest of the conversation"
+  ],
+  "setup_steps": [
+   "Run claude mcp add --transport http --scope user vizard https://mcp.agent.vizard.ai/mcp",
+   "Run /mcp in Claude Code, choose vizard and sign in",
+   "Brief it like an editor: what the video is for, where it goes, how long, and which materials to use"
+  ],
+  "repo": null,
+  "url": "https://mcp.agent.vizard.ai/docs",
+  "author": "Vizard",
+  "stars": null,
+  "last_updated": "unknown",
+  "license": "Commercial service",
+  "archived": false,
+  "github_description": "",
+  "source": "Official MCP docs: https://mcp.agent.vizard.ai/docs and docs.vizard.ai",
+  "verified_on": "2026-10-21",
+  "mcp_url": "https://mcp.agent.vizard.ai/mcp",
+  "mcp_auth": "OAuth sign in",
+  "mcp_plan": "Free accounts use the Flash tier. Paid plans can also use Pro, Max and Ultra",
+  "official": true
+ }
+]
