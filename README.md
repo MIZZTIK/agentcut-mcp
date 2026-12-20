@@ -1,5 +1,7 @@
 # AgentCut MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mizztik-agentcut-mcp-7c411f53/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mizztik-agentcut-mcp-7c411f53)
+
 AgentCut is a directory of AI agent tools and MCP servers for video editors. It focuses on editing with Claude Code and making motion graphics with Claude, across After Effects, Premiere Pro, DaVinci Resolve, CapCut, Final Cut Pro, FFmpeg, Blender, Remotion and n8n
 
 This MCP server lets your agent search that directory while you work. It is read only and needs no account or key
